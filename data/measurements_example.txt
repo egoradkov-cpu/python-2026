@@ -1,0 +1,7 @@
+Minsk;7.3
+Hamburg;12.0
+Minsk;-3.4
+Zürich;-3.4
+Minsk;7.2
+Hamburg;12.1
+Zürich;0.0

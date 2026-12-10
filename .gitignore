@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.DS_Store
+
+# Большие входные файлы создаются локально генератором.
+measurements*.txt
+data/measurements*.txt
+data/*.out
+!data/measurements_example.txt
+!data/measurements_example.out
+/m1m.txt
+/m10m.txt
+/m100m.txt
+
+# Результаты профилировщика можно восстановить командами из lab3.
+*.prof
+lab3/results/trace_*.csv.tmp
