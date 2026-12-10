@@ -1,0 +1,963 @@
+version,file,line,func,ncalls,tottime,cumtime
+v1-dict,~,0,<method 'find' of 'bytearray' objects>,20,2.9400000000000002e-06,2.9400000000000002e-06
+v1-dict,~,0,<method 'translate' of 'bytearray' objects>,4,1.4400000000000002e-06,1.4400000000000002e-06
+v1-dict,~,0,<method 'append' of 'list' objects>,101,1.4091000000000001e-05,1.4091000000000001e-05
+v1-dict,~,0,<method 'extend' of 'list' objects>,12,6.81e-06,9.51e-06
+v1-dict,~,0,<method 'pop' of 'list' objects>,21,2.9400000000000002e-06,2.9400000000000002e-06
+v1-dict,~,0,<method 'remove' of 'list' objects>,19,3.0090000000000003e-06,3.0090000000000003e-06
+v1-dict,~,0,<built-in method from_bytes>,18,2.8800000000000004e-06,2.8800000000000004e-06
+v1-dict,~,0,<method 'get' of 'dict' objects>,55,1.2291000000000001e-05,1.2291000000000001e-05
+v1-dict,~,0,<method 'pop' of 'dict' objects>,11,3.5900000000000004e-06,3.5900000000000004e-06
+v1-dict,~,0,<method 'items' of 'dict' objects>,2,5.900000000000001e-07,5.900000000000001e-07
+v1-dict,~,0,<method 'update' of 'dict' objects>,3,1.04e-06,1.04e-06
+v1-dict,~,0,<built-in method fromkeys>,2,1.5500000000000002e-06,1.5500000000000002e-06
+v1-dict,~,0,<built-in method __new__ of type object at 0x136d320>,21,2.8741e-05,2.8741e-05
+v1-dict,~,0,<method 'replace' of 'str' objects>,1,3.0000000000000004e-07,3.0000000000000004e-07
+v1-dict,~,0,<method 'split' of 'str' objects>,10000001,1.312866812,1.312866812
+v1-dict,~,0,<method 'join' of 'str' objects>,290,4.143e-05,4.143e-05
+v1-dict,~,0,<method 'rfind' of 'str' objects>,12,2.03e-06,2.03e-06
+v1-dict,~,0,<method 'rstrip' of 'str' objects>,10000566,1.014953685,1.014953685
+v1-dict,~,0,<method 'rpartition' of 'str' objects>,94,1.4779e-05,1.4779e-05
+v1-dict,~,0,<method 'startswith' of 'str' objects>,12,2.6700000000000003e-06,2.6700000000000003e-06
+v1-dict,~,0,<method 'endswith' of 'str' objects>,6,1.13e-06,1.13e-06
+v1-dict,~,0,<built-in method builtins.__build_class__>,17,0.00018604,0.00028959
+v1-dict,~,0,<built-in method builtins.__import__>,2,2.33e-06,2.678e-05
+v1-dict,~,0,<built-in method builtins.abs>,1233,8.2817e-05,8.2817e-05
+v1-dict,~,0,<built-in method builtins.callable>,1,4.5000000000000003e-07,4.5000000000000003e-07
+v1-dict,~,0,<built-in method builtins.chr>,32,2.95e-06,2.95e-06
+v1-dict,~,0,<built-in method builtins.exec>,8,3.1299e-05,14.331631425000001
+v1-dict,~,0,<built-in method builtins.getattr>,76,1.684e-05,1.684e-05
+v1-dict,~,0,<built-in method builtins.hasattr>,24,7.91e-06,7.91e-06
+v1-dict,~,0,<built-in method builtins.isinstance>,116,1.5218e-05,1.5218e-05
+v1-dict,~,0,<built-in method builtins.len>,146,1.8880000000000002e-05,1.9810000000000002e-05
+v1-dict,~,0,<built-in method builtins.max>,9999601,0.774909513,0.774917603
+v1-dict,~,0,<built-in method builtins.min>,9999597,0.7894309530000001,0.7894309530000001
+v1-dict,~,0,<built-in method builtins.ord>,6,7.7e-07,7.7e-07
+v1-dict,~,0,<built-in method builtins.print>,411,0.00044706000000000005,0.00044706000000000005
+v1-dict,~,0,<built-in method builtins.round>,10000000,0.96177268,0.96177268
+v1-dict,~,0,<built-in method builtins.setattr>,20,5.53e-06,5.53e-06
+v1-dict,~,0,<built-in method builtins.sorted>,1,7.2651e-05,7.2651e-05
+v1-dict,~,0,<built-in method _imp.acquire_lock>,82,8.959e-06,8.959e-06
+v1-dict,~,0,<built-in method _imp.release_lock>,82,8.900000000000001e-06,8.900000000000001e-06
+v1-dict,~,0,<built-in method _imp.find_frozen>,15,5.201000000000001e-06,5.201000000000001e-06
+v1-dict,~,0,<built-in method _imp.get_frozen_object>,1,9.725e-05,9.725e-05
+v1-dict,~,0,<built-in method _imp.create_builtin>,2,1.218e-05,1.218e-05
+v1-dict,~,0,<built-in method _imp.is_builtin>,17,1.0510000000000001e-05,1.0510000000000001e-05
+v1-dict,~,0,<built-in method _imp.exec_builtin>,2,1.3170000000000001e-05,1.3170000000000001e-05
+v1-dict,~,0,<built-in method _imp._fix_co_filename>,6,1.04e-06,1.04e-06
+v1-dict,~,0,<built-in method marshal.loads>,6,0.00063186,0.00063186
+v1-dict,~,0,<built-in method sys.exit>,1,3.349e-06,3.349e-06
+v1-dict,~,0,<built-in method sys.intern>,3,9.600000000000001e-07,9.600000000000001e-07
+v1-dict,~,0,<method 'disable' of '_lsprof.Profiler' objects>,1,0.0015882000000000001,0.0015882000000000001
+v1-dict,~,0,<built-in method posix.stat>,73,0.00025116900000000003,0.00025116900000000003
+v1-dict,~,0,<built-in method posix.listdir>,2,0.00024262,0.00024262
+v1-dict,~,0,<built-in method posix._path_splitroot_ex>,1,3e-06,3e-06
+v1-dict,~,0,<built-in method posix.fspath>,19,3.12e-06,3.12e-06
+v1-dict,~,0,<built-in method _codecs.utf_8_decode>,16817,0.048939325000000006,0.048939325000000006
+v1-dict,~,0,<built-in method _io.open>,1,2.11e-05,5.2170000000000004e-05
+v1-dict,~,0,<built-in method _io.text_encoding>,1,4.0000000000000003e-07,4.0000000000000003e-07
+v1-dict,~,0,<built-in method _io.open_code>,6,6.244e-05,6.244e-05
+v1-dict,~,0,<method '__exit__' of '_io._IOBase' objects>,7,2.9670000000000002e-05,2.9670000000000002e-05
+v1-dict,~,0,<method 'read' of '_io.BufferedReader' objects>,6,3.061e-05,3.061e-05
+v1-dict,~,0,<built-in method _sre.compile>,2,1.4000000000000001e-06,1.4000000000000001e-06
+v1-dict,~,0,<built-in method _thread.allocate_lock>,17,3.849e-06,3.849e-06
+v1-dict,~,0,<built-in method _thread.get_ident>,38,6.001000000000001e-06,6.001000000000001e-06
+v1-dict,~,0,<method '__exit__' of '_thread.RLock' objects>,38,6.3100000000000006e-06,6.3100000000000006e-06
+v1-dict,~,0,<built-in method _weakref._remove_dead_weakref>,19,3.871e-06,3.871e-06
+v1-dict,~,0,<built-in method _abc._abc_init>,1,7.360000000000001e-06,7.360000000000001e-06
+v1-dict,~,0,<built-in method _abc._abc_register>,1,1.2900000000000001e-06,8.050000000000001e-06
+v1-dict,~,0,<built-in method _abc._abc_subclasscheck>,1,2.24e-06,5.860000000000001e-06
+v1-dict,<frozen importlib._bootstrap>,1240,_find_spec,17,6.6808e-05,0.001514769
+v1-dict,<frozen importlib._bootstrap_external>,694,_classify_pyc,6,8.68e-06,1.703e-05
+v1-dict,<frozen zipimport>,68,__init__,2,1.1511e-05,2.746e-05
+v1-dict,<frozen importlib._bootstrap>,372,release,19,2.93e-05,4.4370000000000004e-05
+v1-dict,<frozen importlib._bootstrap>,304,acquire,19,5.3259000000000006e-05,0.00030854
+v1-dict,<frozen importlib._bootstrap>,426,_get_module_lock,19,3.667e-05,5.656e-05
+v1-dict,<frozen importlib._bootstrap>,662,spec_from_loader,3,5e-06,1.097e-05
+v1-dict,<frozen importlib._bootstrap>,733,_init_module_attrs,9,2.417e-05,9.691e-05
+v1-dict,<frozen importlib._bootstrap_external>,1676,_fill_cache,2,5.72e-06,0.00024944
+v1-dict,<frozen importlib._bootstrap>,911,_load_unlocked,9,2.5370000000000003e-05,0.00317268
+v1-dict,<frozen importlib._bootstrap>,1306,_find_and_load_unlocked,17,3.5072e-05,0.00381393
+v1-dict,<frozen importlib._bootstrap>,1103,_resolve_filename,1,2.4900000000000003e-06,3.3800000000000002e-06
+v1-dict,<frozen importlib._bootstrap>,1407,_handle_fromlist,1,1.01e-06,1.45e-06
+v1-dict,<frozen importlib._bootstrap_external>,1215,get_data,6,1.4940000000000001e-05,0.00011995
+v1-dict,<frozen importlib._bootstrap>,1358,_find_and_load,17,6.2098e-05,0.004036589
+v1-dict,<frozen importlib._bootstrap_external>,509,cache_from_source,12,2.5180000000000003e-05,7.298000000000001e-05
+v1-dict,<frozen importlib._bootstrap_external>,830,spec_from_file_location,6,1.3510000000000001e-05,2.116e-05
+v1-dict,<frozen importlib._bootstrap_external>,1523,_get_spec,14,5.4102000000000005e-05,0.00135362
+v1-dict,<frozen importlib._bootstrap_external>,1094,get_code,6,3.601e-05,0.0008886600000000001
+v1-dict,<frozen importlib._bootstrap_external>,1625,find_spec,54,0.00019847000000000002,0.00098076
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,257,_parse_path,1,7.450000000000001e-06,1.195e-05
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,239,__next,16,4.47e-06,4.47e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/__init__.py,330,_compile,2,1.4900000000000001e-05,0.00027903000000000004
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,954,fix_flags,2,1.63e-06,1.85e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/enum.py,1158,__new__,2,1.1600000000000001e-06,1.1600000000000001e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,970,parse,2,1.1230000000000001e-05,0.00011313000000000001
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,470,_get_charset_prefix,2,2.5800000000000003e-06,3.17e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,439,_get_literal_prefix,4,7.840000000000001e-06,9.66e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,214,_compile_charset,4,3.96e-06,5.98e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_abc.py,403,PathBase,1,1.0290000000000001e-05,1.0290000000000001e-05
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,511,_parse,4,3.1990000000000004e-05,7.421000000000001e-05
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,451,_parse_sub,4,2.29e-05,9.529e-05
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,177,getwidth,6,7.06e-06,8.52e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/glob.py,1,<module>,1,1.825e-05,0.00055656
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,37,_compile,4,1.396e-05,3.58e-05
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,241,_optimize_charset,4,1.7420000000000003e-05,3.8360000000000005e-05
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,514,_compile_info,2,1.887e-05,6.393e-05
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,117,__init__,1,2.39e-06,3.23e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,482,Path,1,1.213e-05,1.3820000000000002e-05
+v1-dict,/mnt/agents/output/Python-2026-solutions/versions/v1-dict/main.py,35,main,1,0.00035662300000000003,14.321799147
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,743,compile,2,1.1560000000000001e-05,0.00024195000000000003
+v1-dict,<frozen ntpath>,1,<module>,1,3.8440000000000005e-05,0.0007236800000000001
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,1,<module>,1,1.196e-05,5.618e-05
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_abc.py,101,PurePathBase,1,6.77e-06,6.77e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,59,PurePath,1,1.1520000000000002e-05,1.1520000000000002e-05
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,1,<module>,1,1.675e-05,0.0014221300000000002
+v1-dict,/mnt/agents/output/Python-2026-solutions/versions/v1-dict/main.py,17,collect_stats,1,9.412475982,14.320441207
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,227,__str__,1,7.0300000000000005e-06,2.657e-05
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,462,PurePosixPath,1,6.7e-07,6.7e-07
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,472,PureWindowsPath,1,4.6000000000000004e-07,4.6000000000000004e-07
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,30,_PathParents,1,8.4e-07,8.4e-07
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,420,WarningMessage,1,5.4e-07,5.4e-07
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,166,__fspath__,1,1.7500000000000002e-06,2.8320000000000003e-05
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,207,_OptionError,1,4.3e-07,4.3e-07
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/fnmatch.py,1,<module>,1,1.643e-05,3.516e-05
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,505,__new__,1,6.800000000000001e-07,1.06e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,212,_processoptions,1,2.6e-07,2.6e-07
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,277,_raw_path,1,7.7e-07,9.5e-07
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,498,__init__,1,2.06e-06,5.29e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,518,deprecated,1,2.37e-06,2.37e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,442,catch_warnings,1,2.9700000000000004e-06,2.9700000000000004e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,237,_format_parsed_parts,1,1.26e-06,1.59e-06
+v1-dict,/mnt/agents/output/Python-2026-solutions/versions/v1-dict/main.py,1,<module>,1,0.005777631,14.331618166
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,289,drive,1,4.68e-06,1.758e-05
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,298,root,1,1.1e-07,1.1e-07
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,307,_tail,1,2.6e-07,2.6e-07
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,839,PosixPath,1,7.100000000000001e-07,7.100000000000001e-07
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,851,WindowsPath,1,5.000000000000001e-07,5.000000000000001e-07
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,529,open,1,2.79e-06,5.5360000000000005e-05
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_abc.py,55,ParserBase,1,3.36e-06,3.36e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/__init__.py,1,<module>,1,8.79e-06,0.00305916
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,431,_get_iscased,6,8.4e-07,8.4e-07
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,167,__getitem__,8,3.12e-06,4.090000000000001e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,31,_combine_flags,6,1.35e-06,1.35e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,573,isstring,4,1.3300000000000002e-06,1.81e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,163,__len__,4,9.300000000000001e-07,1.46e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,82,groups,8,1.8800000000000002e-06,2.82e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,112,__init__,4,8.7e-07,8.7e-07
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_abc.py,48,UnsupportedOperation,1,4.2e-07,4.2e-07
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,230,__init__,2,2.9300000000000003e-06,4.1000000000000006e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,448,_uniq,2,2.68e-06,4.23e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,175,append,4,1.25e-06,1.85e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,255,match,16,2.9800000000000003e-06,4.450000000000001e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,260,get,12,3.4500000000000004e-06,5.49e-06
+v1-dict,/mnt/agents/output/Python-2026-solutions/versions/v1-dict/main.py,13,rounded_mean_tenths,411,5.5532e-05,5.5532e-05
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,292,tell,8,2.3200000000000002e-06,3.2500000000000002e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/glob.py,554,_StringGlobber,1,7.91e-06,7.91e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_abc.py,1,<module>,1,1.4550000000000001e-05,0.0009363800000000001
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/glob.py,358,_Globber,1,6.740000000000001e-06,6.740000000000001e-06
+v1-dict,<frozen os>,1127,__subclasshook__,1,1.98e-06,3.62e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/functools.py,677,cache,1,1.3600000000000001e-06,9.34e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,97,closegroup,2,3.0700000000000003e-06,7.830000000000001e-06
+v1-dict,/mnt/agents/output/Python-2026-solutions/versions/v1-dict/main.py,7,format_tenths,1233,0.00033675700000000003,0.00041957400000000003
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,76,__init__,2,6.6e-07,6.6e-07
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/functools.py,544,decorating_function,3,6.51e-06,3.0270000000000003e-05
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/__init__.py,287,compile,2,2.9400000000000002e-06,0.00028197000000000004
+v1-dict,<frozen importlib._bootstrap>,1014,is_package,2,2.6e-07,2.6e-07
+v1-dict,<frozen importlib._bootstrap_external>,71,_relax_case,54,4.4e-06,4.4e-06
+v1-dict,<frozen importlib._bootstrap_external>,1018,create_module,6,7.000000000000001e-07,7.000000000000001e-07
+v1-dict,<frozen importlib._bootstrap>,480,_call_with_frames_removed,28,1.2389000000000001e-05,0.0030624000000000003
+v1-dict,<frozen codecs>,263,__init__,1,2.2e-07,2.2e-07
+v1-dict,<frozen abc>,110,register,1,1.2700000000000001e-06,9.32e-06
+v1-dict,<frozen abc>,121,__subclasscheck__,1,9.000000000000001e-07,6.7600000000000005e-06
+v1-dict,<frozen importlib._bootstrap>,445,cb,17,1.22e-05,1.798e-05
+v1-dict,<frozen importlib._bootstrap>,491,_verbose_message,281,2.724e-05,2.724e-05
+v1-dict,<frozen importlib._bootstrap>,1128,find_spec,15,1.25e-05,2.7870000000000003e-05
+v1-dict,<frozen importlib._bootstrap>,79,__init__,19,9.451e-06,9.451e-06
+v1-dict,<frozen importlib._bootstrap>,48,_new_module,7,4.77e-06,4.77e-06
+v1-dict,<frozen importlib._bootstrap_external>,145,_path_stat,73,1.8801000000000002e-05,0.00026997
+v1-dict,<frozen importlib._bootstrap_external>,185,_path_isabs,8,3.27e-06,4.84e-06
+v1-dict,<frozen importlib._bootstrap>,420,__exit__,17,6.27e-06,4.529e-05
+v1-dict,<frozen importlib._bootstrap>,997,exec_module,2,1.21e-06,1.544e-05
+v1-dict,<frozen importlib._bootstrap>,1222,__enter__,46,9.821000000000001e-06,1.4530000000000001e-05
+v1-dict,<frozen importlib._bootstrap>,1226,__exit__,46,1.041e-05,1.565e-05
+v1-dict,<frozen importlib._bootstrap_external>,1605,<genexpr>,16,2.7e-06,2.7e-06
+v1-dict,<frozen importlib._bootstrap>,463,_lock_unlock_module,2,3.5600000000000002e-06,2.445e-05
+v1-dict,<frozen importlib._bootstrap>,599,__init__,17,4.090000000000001e-06,4.090000000000001e-06
+v1-dict,<frozen importlib._bootstrap>,632,cached,12,4.42e-06,5.8630000000000006e-05
+v1-dict,<frozen importlib._bootstrap_external>,639,_get_cached,6,8.910000000000001e-06,5.4210000000000004e-05
+v1-dict,<frozen importlib._bootstrap_external>,727,_validate_timestamp_pyc,6,5.62e-06,1.336e-05
+v1-dict,<frozen importlib._bootstrap_external>,779,_compile_bytecode,6,1.0680000000000001e-05,0.00064523
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/enum.py,696,__call__,2,4.980000000000001e-06,6.1400000000000005e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/functools.py,36,update_wrapper,3,1.217e-05,2.3760000000000003e-05
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/enum.py,1609,__and__,2,6.560000000000001e-06,1.7460000000000002e-05
+v1-dict,<frozen importlib._bootstrap>,1171,exec_module,1,1.0900000000000002e-06,0.00082653
+v1-dict,<frozen importlib._bootstrap_external>,131,_path_join,277,0.0001497,0.00024188
+v1-dict,<frozen importlib._bootstrap_external>,671,_check_name_wrapper,6,5.21e-06,5.9e-06
+v1-dict,<frozen importlib._bootstrap>,173,__exit__,19,6.122e-06,9.131000000000001e-06
+v1-dict,<frozen importlib._bootstrap>,501,_requires_builtin_wrapper,2,4.1100000000000005e-06,4.3700000000000005e-06
+v1-dict,<frozen importlib._bootstrap_external>,89,_unpack_uint32,18,1.0140000000000001e-05,1.4900000000000001e-05
+v1-dict,<frozen importlib._bootstrap_external>,169,_path_isdir,2,1.7700000000000002e-06,9.13e-06
+v1-dict,<frozen importlib._bootstrap_external>,1234,path_stats,6,2.86e-06,2.139e-05
+v1-dict,<frozen importlib._bootstrap_external>,1717,path_hook_for_FileFinder,2,5.4400000000000004e-06,3.338e-05
+v1-dict,<frozen importlib._bootstrap_external>,1501,_path_importer_cache,66,1.7019e-05,0.000310349
+v1-dict,<frozen importlib._bootstrap_external>,1599,__init__,2,8.16e-06,1.881e-05
+v1-dict,<frozen importlib._bootstrap>,989,create_module,2,1.83e-06,1.539e-05
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,389,_mk_bitmap,4,1.2810000000000001e-05,1.4680000000000002e-05
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/enum.py,1591,_get_value,6,3.52e-06,4.76e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,576,_code,2,1.308e-05,0.00011308000000000001
+v1-dict,<frozen importlib._bootstrap>,806,module_from_spec,9,1.556e-05,0.00013672
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/functools.py,504,lru_cache,3,3.27e-06,4.13e-06
+v1-dict,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,85,opengroup,2,2.5e-06,4.33e-06
+v1-dict,<frozen importlib._bootstrap>,74,__new__,19,0.000162339,0.00016734
+v1-dict,<frozen importlib._bootstrap_external>,139,<genexpr>,24,6.0600000000000004e-06,8.09e-06
+v1-dict,<frozen abc>,105,__new__,1,2.51e-06,3.3230000000000005e-05
+v1-dict,<frozen codecs>,312,__init__,1,2.5300000000000003e-06,2.7500000000000004e-06
+v1-dict,<frozen importlib._bootstrap>,158,__init__,19,2.339e-06,2.339e-06
+v1-dict,<frozen importlib._bootstrap>,412,__init__,17,3.091e-06,3.091e-06
+v1-dict,<frozen importlib._bootstrap>,653,has_location,9,1.21e-06,1.21e-06
+v1-dict,<frozen importlib._bootstrap_external>,164,_path_isfile,9,3.830000000000001e-06,4.4000000000000006e-05
+v1-dict,<frozen importlib._bootstrap_external>,1185,__init__,6,9.400000000000001e-07,9.400000000000001e-07
+v1-dict,<frozen importlib._bootstrap_external>,1210,get_filename,6,6.900000000000001e-07,6.900000000000001e-07
+v1-dict,<frozen importlib._bootstrap_external>,1620,_get_spec,6,1.073e-05,3.283e-05
+v1-dict,<frozen importlib._bootstrap>,982,find_spec,17,7.241000000000001e-06,2.7161000000000003e-05
+v1-dict,<frozen importlib._bootstrap_external>,137,_path_split,12,1.0850000000000001e-05,2.5540000000000003e-05
+v1-dict,<frozen importlib._bootstrap_external>,155,_path_is_mode_type,11,5.680000000000001e-06,4.753e-05
+v1-dict,<frozen importlib._bootstrap>,82,remove,19,1.1069e-05,1.4940000000000001e-05
+v1-dict,<frozen importlib._bootstrap>,124,setdefault,19,2.2579000000000002e-05,0.00019937
+v1-dict,<frozen importlib._bootstrap_external>,1488,_path_hooks,2,0.00023249000000000002,0.00029333
+v1-dict,<frozen importlib._bootstrap_external>,1552,find_spec,14,9.13e-06,0.00136275
+v1-dict,<frozen importlib._bootstrap>,162,__enter__,19,1.6969e-05,0.00021981000000000002
+v1-dict,<frozen importlib._bootstrap>,232,__init__,17,1.1591000000000001e-05,1.544e-05
+v1-dict,<frozen importlib._bootstrap_external>,190,_path_abspath,8,2.92e-06,7.76e-06
+v1-dict,<frozen importlib._bootstrap>,1158,create_module,1,1.6400000000000002e-06,2.1800000000000003e-06
+v1-dict,<frozen _collections_abc>,108,_check_methods,1,1.6400000000000002e-06,1.6400000000000002e-06
+v1-dict,<frozen importlib._bootstrap>,416,__enter__,17,1.3319e-05,0.00036287900000000003
+v1-dict,<frozen importlib._bootstrap>,645,parent,12,3.830000000000001e-06,5.4300000000000005e-06
+v1-dict,<frozen codecs>,322,decode,16817,0.005080207000000001,0.054019532
+v1-dict,<frozen importlib._bootstrap_external>,1021,exec_module,6,1.108e-05,0.0031329300000000003
+v2-class,~,0,<method 'find' of 'bytearray' objects>,20,2.827e-06,2.827e-06
+v2-class,~,0,<method 'translate' of 'bytearray' objects>,4,1.822e-06,1.822e-06
+v2-class,~,0,<method 'append' of 'list' objects>,103,1.4387000000000001e-05,1.4387000000000001e-05
+v2-class,~,0,<method 'extend' of 'list' objects>,12,6.691000000000001e-06,9.489e-06
+v2-class,~,0,<method 'pop' of 'list' objects>,22,4.1220000000000005e-06,4.1220000000000005e-06
+v2-class,~,0,<method 'remove' of 'list' objects>,20,3.366e-06,3.366e-06
+v2-class,~,0,<built-in method from_bytes>,21,3.892e-06,3.892e-06
+v2-class,~,0,<method 'get' of 'dict' objects>,10000058,1.202659245,1.202659245
+v2-class,~,0,<method 'pop' of 'dict' objects>,12,3.907e-06,3.907e-06
+v2-class,~,0,<method 'items' of 'dict' objects>,2,4.3100000000000003e-07,4.3100000000000003e-07
+v2-class,~,0,<method 'update' of 'dict' objects>,3,8.71e-07,8.71e-07
+v2-class,~,0,<built-in method fromkeys>,2,1.289e-06,1.289e-06
+v2-class,~,0,<built-in method __new__ of type object at 0x136d320>,22,2.2060000000000002e-05,2.2060000000000002e-05
+v2-class,~,0,<method 'replace' of 'str' objects>,1,2.89e-07,2.89e-07
+v2-class,~,0,<method 'split' of 'str' objects>,10000001,1.3090628320000002,1.3090628320000002
+v2-class,~,0,<method 'join' of 'str' objects>,298,4.3469e-05,4.3469e-05
+v2-class,~,0,<method 'rfind' of 'str' objects>,14,2.018e-06,2.018e-06
+v2-class,~,0,<method 'rstrip' of 'str' objects>,10000580,0.959239809,0.959239809
+v2-class,~,0,<method 'rpartition' of 'str' objects>,99,2.2436e-05,2.2436e-05
+v2-class,~,0,<method 'startswith' of 'str' objects>,15,3.3540000000000004e-06,3.3540000000000004e-06
+v2-class,~,0,<method 'endswith' of 'str' objects>,7,1.212e-06,1.212e-06
+v2-class,~,0,<built-in method builtins.__build_class__>,18,0.00018922900000000001,0.000517499
+v2-class,~,0,<built-in method builtins.__import__>,2,2.48e-06,2.5889000000000002e-05
+v2-class,~,0,<built-in method builtins.abs>,1233,8.136000000000001e-05,8.136000000000001e-05
+v2-class,~,0,<built-in method builtins.callable>,1,2.2900000000000003e-07,2.2900000000000003e-07
+v2-class,~,0,<built-in method builtins.chr>,32,3.023e-06,3.023e-06
+v2-class,~,0,<built-in method builtins.exec>,9,3.4213e-05,14.070917891
+v2-class,~,0,<built-in method builtins.getattr>,82,1.6458e-05,1.6458e-05
+v2-class,~,0,<built-in method builtins.hasattr>,26,8.281e-06,8.281e-06
+v2-class,~,0,<built-in method builtins.isinstance>,119,1.5598000000000002e-05,1.5598000000000002e-05
+v2-class,~,0,<built-in method builtins.len>,153,2.1868e-05,2.3259000000000002e-05
+v2-class,~,0,<built-in method builtins.max>,14,8.568e-06,1.7310000000000002e-05
+v2-class,~,0,<built-in method builtins.min>,8,1.209e-06,1.209e-06
+v2-class,~,0,<built-in method builtins.ord>,6,7.09e-07,7.09e-07
+v2-class,~,0,<built-in method builtins.print>,411,0.00542268,0.00542268
+v2-class,~,0,<built-in method builtins.round>,10000000,0.9453480750000001,0.9453480750000001
+v2-class,~,0,<built-in method builtins.setattr>,20,5.529000000000001e-06,5.529000000000001e-06
+v2-class,~,0,<built-in method builtins.sorted>,1,6.75e-05,6.75e-05
+v2-class,~,0,<built-in method _imp.acquire_lock>,87,9.754e-06,9.754e-06
+v2-class,~,0,<built-in method _imp.release_lock>,87,1.0061e-05,1.0061e-05
+v2-class,~,0,<built-in method _imp.find_frozen>,16,6.219e-06,6.219e-06
+v2-class,~,0,<built-in method _imp.get_frozen_object>,1,9.564000000000001e-05,9.564000000000001e-05
+v2-class,~,0,<built-in method _imp.create_builtin>,2,1.3530000000000001e-05,1.3530000000000001e-05
+v2-class,~,0,<built-in method _imp.is_builtin>,18,1.0320000000000001e-05,1.0320000000000001e-05
+v2-class,~,0,<built-in method _imp.exec_builtin>,2,1.6950000000000002e-05,1.6950000000000002e-05
+v2-class,~,0,<built-in method _imp._fix_co_filename>,7,1.41e-06,1.41e-06
+v2-class,~,0,<built-in method marshal.loads>,7,0.000665681,0.000665681
+v2-class,~,0,<built-in method sys.exit>,1,3.4700000000000002e-06,3.4700000000000002e-06
+v2-class,~,0,<built-in method sys.intern>,3,1.4400000000000002e-06,1.4400000000000002e-06
+v2-class,~,0,<method 'disable' of '_lsprof.Profiler' objects>,1,0.00026263,0.00026263
+v2-class,~,0,<built-in method posix.stat>,76,0.00038703800000000003,0.00038703800000000003
+v2-class,~,0,<built-in method posix.listdir>,3,0.0002665,0.0002665
+v2-class,~,0,<built-in method posix._path_splitroot_ex>,1,4.47e-06,4.47e-06
+v2-class,~,0,<built-in method posix.fspath>,22,3.193e-06,3.193e-06
+v2-class,~,0,<built-in method _codecs.utf_8_decode>,16817,0.049212133000000005,0.049212133000000005
+v2-class,~,0,<built-in method _io.open>,1,2.406e-05,5.852e-05
+v2-class,~,0,<built-in method _io.text_encoding>,1,4.900000000000001e-07,4.900000000000001e-07
+v2-class,~,0,<built-in method _io.open_code>,7,0.010480823,0.010480823
+v2-class,~,0,<method '__exit__' of '_io._IOBase' objects>,8,0.0009098880000000001,0.0009098880000000001
+v2-class,~,0,<method 'read' of '_io.BufferedReader' objects>,7,0.000178657,0.000178657
+v2-class,~,0,<built-in method _sre.compile>,2,1.8710000000000002e-06,1.8710000000000002e-06
+v2-class,~,0,<built-in method _thread.allocate_lock>,18,3.4430000000000003e-06,3.4430000000000003e-06
+v2-class,~,0,<built-in method _thread.get_ident>,40,5.150000000000001e-06,5.150000000000001e-06
+v2-class,~,0,<method '__exit__' of '_thread.RLock' objects>,40,7.190000000000001e-06,7.190000000000001e-06
+v2-class,~,0,<built-in method _weakref._remove_dead_weakref>,20,3.9e-06,3.9e-06
+v2-class,~,0,<built-in method _abc._abc_init>,1,6.220000000000001e-06,6.220000000000001e-06
+v2-class,~,0,<built-in method _abc._abc_register>,1,1.19e-06,8.96e-06
+v2-class,~,0,<built-in method _abc._abc_subclasscheck>,1,1.79e-06,6.5800000000000005e-06
+v2-class,<frozen importlib._bootstrap>,1240,_find_spec,18,6.362300000000001e-05,0.0014853660000000001
+v2-class,<frozen importlib._bootstrap_external>,694,_classify_pyc,7,1.0852e-05,2.101e-05
+v2-class,<frozen zipimport>,68,__init__,2,9.989e-06,2.4802e-05
+v2-class,<frozen importlib._bootstrap>,372,release,20,3.2981e-05,5.0558000000000006e-05
+v2-class,<frozen importlib._bootstrap>,304,acquire,20,6.160800000000001e-05,0.00017313200000000002
+v2-class,<frozen importlib._bootstrap>,426,_get_module_lock,20,3.8148e-05,6.0201e-05
+v2-class,<frozen importlib._bootstrap>,662,spec_from_loader,3,5.7220000000000004e-06,1.0641e-05
+v2-class,<frozen importlib._bootstrap>,733,_init_module_attrs,10,2.8454000000000002e-05,0.000119202
+v2-class,<frozen importlib._bootstrap_external>,1676,_fill_cache,3,8.318e-06,0.000276249
+v2-class,<frozen importlib._bootstrap>,911,_load_unlocked,10,3.6729e-05,0.014407219
+v2-class,<frozen importlib._bootstrap>,1306,_find_and_load_unlocked,18,3.7339e-05,0.01474768
+v2-class,<frozen importlib._bootstrap>,1103,_resolve_filename,1,2.42e-06,3.1600000000000002e-06
+v2-class,<frozen importlib._bootstrap>,1407,_handle_fromlist,1,8.6e-07,1.19e-06
+v2-class,<frozen importlib._bootstrap_external>,1215,get_data,7,2.029e-05,0.010716369
+v2-class,<frozen importlib._bootstrap>,1358,_find_and_load,18,6.205e-05,0.014836949
+v2-class,<frozen importlib._bootstrap_external>,509,cache_from_source,14,2.9046000000000003e-05,9.2137e-05
+v2-class,<frozen importlib._bootstrap_external>,830,spec_from_file_location,7,1.5211e-05,2.3838e-05
+v2-class,<frozen importlib._bootstrap_external>,1523,_get_spec,15,5.5863000000000004e-05,0.0013237790000000002
+v2-class,<frozen importlib._bootstrap_external>,1094,get_code,7,4.2289e-05,0.011543858
+v2-class,<frozen importlib._bootstrap_external>,1625,find_spec,55,0.000202067,0.0011650410000000001
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/__init__.py,330,_compile,2,1.6291e-05,0.00029902
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,954,fix_flags,2,1.698e-06,1.889e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/enum.py,1158,__new__,2,1.351e-06,1.351e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,970,parse,2,1.2e-05,0.00012078
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_abc.py,403,PathBase,1,1.2351e-05,1.2351e-05
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,743,compile,2,1.204e-05,0.00025928
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,214,_compile_charset,4,4.604e-06,6.302e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,470,_get_charset_prefix,2,2.742e-06,3.36e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,439,_get_literal_prefix,4,6.822e-06,9.080000000000001e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,239,__next,16,6.018000000000001e-06,6.018000000000001e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,177,getwidth,6,6.8620000000000005e-06,8.071000000000001e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,451,_parse_sub,4,2.3357e-05,0.0001017
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,37,_compile,4,1.3387e-05,3.536e-05
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,514,_compile_info,2,2.0029e-05,7.2618e-05
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,241,_optimize_charset,4,1.6893000000000002e-05,4.5029000000000005e-05
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,511,_parse,4,3.3511000000000005e-05,8.016e-05
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/glob.py,1,<module>,1,1.6871e-05,0.0005955600000000001
+v2-class,/mnt/agents/output/Python-2026-solutions/versions/v2-class/main.py,9,collect_stats,1,8.095390733,14.049470872
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_abc.py,101,PurePathBase,1,8.451000000000001e-06,8.451000000000001e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,257,_parse_path,1,8.17e-06,1.48e-05
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,482,Path,1,0.00023894,0.00024025
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,59,PurePath,1,1.305e-05,1.305e-05
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,1,<module>,1,1.682e-05,0.001648389
+v2-class,/mnt/agents/output/Python-2026-solutions/versions/v2-class/main.py,23,main,1,0.00032556,14.056025262
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,117,__init__,1,4.530000000000001e-06,5.53e-06
+v2-class,<frozen ntpath>,1,<module>,1,3.7267e-05,0.0007260690000000001
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,1,<module>,1,1.128e-05,5.4040000000000004e-05
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,277,_raw_path,1,8.100000000000001e-07,1.0000000000000002e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,212,_processoptions,1,3.2e-07,3.2e-07
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,498,__init__,1,2.4900000000000003e-06,8.020000000000001e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,518,deprecated,1,2.02e-06,2.02e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/fnmatch.py,1,<module>,1,1.0238000000000001e-05,2.886e-05
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,505,__new__,1,9.9e-07,1.34e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,30,_PathParents,1,7.7e-07,7.7e-07
+v2-class,/mnt/agents/output/Python-2026-solutions/versions/v2-class/stats.py,15,__init__,411,3.8010000000000004e-05,3.8010000000000004e-05
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,420,WarningMessage,1,9.800000000000001e-07,9.800000000000001e-07
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,462,PurePosixPath,1,6.000000000000001e-07,6.000000000000001e-07
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,472,PureWindowsPath,1,4.0000000000000003e-07,4.0000000000000003e-07
+v2-class,/mnt/agents/output/Python-2026-solutions/versions/v2-class/stats.py,10,rounded_mean_tenths,411,4.9880000000000004e-05,4.9880000000000004e-05
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,227,__str__,1,7.670000000000001e-06,3.071e-05
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,207,_OptionError,1,8.5e-07,8.5e-07
+v2-class,/mnt/agents/output/Python-2026-solutions/versions/v2-class/stats.py,4,format_tenths,1233,0.00033555,0.00041691000000000005
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,442,catch_warnings,1,1.5e-06,1.5e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,289,drive,1,5.330000000000001e-06,2.1130000000000003e-05
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,298,root,1,1.1e-07,1.1e-07
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,307,_tail,1,1.2000000000000002e-07,1.2000000000000002e-07
+v2-class,/mnt/agents/output/Python-2026-solutions/versions/v2-class/stats.py,21,update,9999589,1.4823733490000002,1.4823733490000002
+v2-class,/mnt/agents/output/Python-2026-solutions/versions/v2-class/stats.py,53,__repr__,411,0.00026237,0.0007291600000000001
+v2-class,/mnt/agents/output/Python-2026-solutions/versions/v2-class/stats.py,14,StationStats,1,2.48e-06,2.48e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,839,PosixPath,1,8.000000000000001e-07,8.000000000000001e-07
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,851,WindowsPath,1,5.7e-07,5.7e-07
+v2-class,/mnt/agents/output/Python-2026-solutions/versions/v2-class/stats.py,1,<module>,1,1.57e-06,1.87e-05
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,166,__fspath__,1,1.61e-06,3.232e-05
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,529,open,1,3.6300000000000004e-06,6.264000000000001e-05
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,230,__init__,2,3.5220000000000003e-06,4.6400000000000005e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,112,__init__,4,1.46e-06,1.46e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,163,__len__,4,1.3910000000000001e-06,1.8200000000000002e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,292,tell,8,2.296e-06,3.1380000000000003e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/glob.py,554,_StringGlobber,1,7.8e-06,7.8e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/glob.py,358,_Globber,1,6.9690000000000005e-06,6.9690000000000005e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,237,_format_parsed_parts,1,1.2700000000000001e-06,1.68e-06
+v2-class,/mnt/agents/output/Python-2026-solutions/versions/v2-class/main.py,1,<module>,1,3.817e-05,14.070905041000001
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_abc.py,1,<module>,1,1.1829000000000001e-05,0.00118552
+v2-class,<frozen os>,1127,__subclasshook__,1,1.57e-06,4.79e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/functools.py,677,cache,1,1.309e-06,9.060000000000001e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,97,closegroup,2,3.44e-06,7.851e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_abc.py,55,ParserBase,1,3.509e-06,3.509e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/__init__.py,1,<module>,1,8.529e-06,0.0036987590000000002
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,76,__init__,2,5.51e-07,5.51e-07
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/functools.py,544,decorating_function,3,8.282000000000001e-06,2.9773e-05
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/__init__.py,287,compile,2,3.311e-06,0.00030233100000000003
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,31,_combine_flags,6,1.529e-06,1.529e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,573,isstring,4,1.133e-06,1.7220000000000002e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,82,groups,8,2.096e-06,2.996e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,167,__getitem__,8,4.688000000000001e-06,5.715e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,431,_get_iscased,6,1.127e-06,1.127e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,576,_code,2,1.3791e-05,0.00012202900000000001
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,175,append,4,1.247e-06,1.8200000000000002e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,255,match,16,2.374e-06,5.365e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,260,get,12,3.6110000000000002e-06,5.709000000000001e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,448,_uniq,2,2.611e-06,3.9e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_abc.py,48,UnsupportedOperation,1,4.800000000000001e-07,4.800000000000001e-07
+v2-class,<frozen importlib._bootstrap>,1014,is_package,2,7.000000000000001e-07,7.000000000000001e-07
+v2-class,<frozen importlib._bootstrap_external>,71,_relax_case,55,4.598000000000001e-06,4.598000000000001e-06
+v2-class,<frozen importlib._bootstrap_external>,1018,create_module,7,6.6e-07,6.6e-07
+v2-class,<frozen importlib._bootstrap>,480,_call_with_frames_removed,30,1.4342000000000001e-05,0.00372419
+v2-class,<frozen codecs>,263,__init__,1,2.5000000000000004e-07,2.5000000000000004e-07
+v2-class,<frozen abc>,110,register,1,1.24e-06,1.02e-05
+v2-class,<frozen abc>,121,__subclasscheck__,1,1.19e-06,7.77e-06
+v2-class,<frozen importlib._bootstrap>,445,cb,18,1.3432000000000001e-05,2.6828e-05
+v2-class,<frozen importlib._bootstrap>,491,_verbose_message,288,2.6354000000000002e-05,2.6354000000000002e-05
+v2-class,<frozen importlib._bootstrap>,1128,find_spec,16,1.3192e-05,2.9853e-05
+v2-class,<frozen importlib._bootstrap>,79,__init__,20,9.801e-06,9.801e-06
+v2-class,<frozen importlib._bootstrap>,48,_new_module,8,5.839e-06,5.839e-06
+v2-class,<frozen importlib._bootstrap_external>,145,_path_stat,76,1.8815000000000002e-05,0.000405853
+v2-class,<frozen importlib._bootstrap_external>,185,_path_isabs,9,3.406e-06,5.329e-06
+v2-class,<frozen importlib._bootstrap>,420,__exit__,18,7.3120000000000005e-06,5.2821e-05
+v2-class,<frozen importlib._bootstrap>,997,exec_module,2,1.1e-06,1.944e-05
+v2-class,<frozen importlib._bootstrap>,1222,__enter__,49,1.0372e-05,1.5304e-05
+v2-class,<frozen importlib._bootstrap>,1226,__exit__,49,1.0824e-05,1.6462000000000003e-05
+v2-class,<frozen importlib._bootstrap_external>,1605,<genexpr>,16,2.798e-06,2.798e-06
+v2-class,<frozen importlib._bootstrap>,463,_lock_unlock_module,2,2.762e-06,2.3409000000000002e-05
+v2-class,<frozen importlib._bootstrap>,599,__init__,18,4.496000000000001e-06,4.496000000000001e-06
+v2-class,<frozen importlib._bootstrap>,632,cached,14,5.256e-06,7.4856e-05
+v2-class,<frozen importlib._bootstrap_external>,639,_get_cached,7,9.9e-06,6.96e-05
+v2-class,<frozen importlib._bootstrap_external>,727,_validate_timestamp_pyc,7,6.579e-06,1.5961000000000002e-05
+v2-class,<frozen importlib._bootstrap_external>,779,_compile_bytecode,7,1.2423000000000001e-05,0.0006812700000000001
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/enum.py,696,__call__,2,4.031e-06,5.382e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/functools.py,36,update_wrapper,3,1.1063e-05,2.1491e-05
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/enum.py,1609,__and__,2,8.403e-06,1.878e-05
+v2-class,<frozen importlib._bootstrap>,1171,exec_module,1,1.2080000000000001e-06,0.000827799
+v2-class,<frozen importlib._bootstrap_external>,131,_path_join,283,0.000166639,0.00026169800000000004
+v2-class,<frozen importlib._bootstrap_external>,671,_check_name_wrapper,7,5.563e-06,6.291e-06
+v2-class,<frozen importlib._bootstrap>,173,__exit__,20,6.373000000000001e-06,9.739000000000001e-06
+v2-class,<frozen importlib._bootstrap>,501,_requires_builtin_wrapper,2,2.6200000000000003e-06,3.3200000000000004e-06
+v2-class,<frozen importlib._bootstrap_external>,89,_unpack_uint32,21,1.2050000000000002e-05,1.7911000000000002e-05
+v2-class,<frozen importlib._bootstrap_external>,169,_path_isdir,2,1.529e-06,8.749e-06
+v2-class,<frozen importlib._bootstrap_external>,1234,path_stats,7,3.609e-06,2.582e-05
+v2-class,<frozen importlib._bootstrap_external>,1717,path_hook_for_FileFinder,2,5.022e-06,3.918e-05
+v2-class,<frozen importlib._bootstrap_external>,1501,_path_importer_cache,67,1.5178000000000001e-05,9.418700000000001e-05
+v2-class,<frozen importlib._bootstrap_external>,1599,__init__,2,1.4700000000000002e-05,2.5409e-05
+v2-class,<frozen importlib._bootstrap>,989,create_module,2,1.7500000000000002e-06,1.7100000000000002e-05
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,389,_mk_bitmap,4,1.9838000000000002e-05,2.2020000000000003e-05
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/enum.py,1591,_get_value,6,3.695e-06,4.9950000000000005e-06
+v2-class,<frozen importlib._bootstrap>,806,module_from_spec,10,1.6053e-05,0.000161705
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/functools.py,504,lru_cache,3,4.9000000000000005e-06,5.56e-06
+v2-class,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,85,opengroup,2,2.729e-06,4.789e-06
+v2-class,<frozen importlib._bootstrap>,74,__new__,20,1.7051e-05,2.2421e-05
+v2-class,<frozen importlib._bootstrap_external>,139,<genexpr>,28,6.724e-06,8.742e-06
+v2-class,<frozen abc>,105,__new__,1,1.8800000000000002e-06,2.4440000000000003e-05
+v2-class,<frozen codecs>,312,__init__,1,1.8900000000000001e-06,2.1400000000000003e-06
+v2-class,<frozen importlib._bootstrap>,158,__init__,20,2.376e-06,2.376e-06
+v2-class,<frozen importlib._bootstrap>,412,__init__,18,3.057e-06,3.057e-06
+v2-class,<frozen importlib._bootstrap>,653,has_location,10,1.08e-06,1.08e-06
+v2-class,<frozen importlib._bootstrap_external>,164,_path_isfile,10,4.746e-06,4.9478e-05
+v2-class,<frozen importlib._bootstrap_external>,1185,__init__,7,1.13e-06,1.13e-06
+v2-class,<frozen importlib._bootstrap_external>,1210,get_filename,7,7.280000000000001e-07,7.280000000000001e-07
+v2-class,<frozen importlib._bootstrap_external>,1620,_get_spec,7,1.1395e-05,3.6363000000000004e-05
+v2-class,<frozen importlib._bootstrap>,982,find_spec,18,7.126e-06,2.6416000000000003e-05
+v2-class,<frozen importlib._bootstrap_external>,137,_path_split,14,1.2401e-05,2.9711e-05
+v2-class,<frozen importlib._bootstrap_external>,155,_path_is_mode_type,12,5.93e-06,5.1952e-05
+v2-class,<frozen importlib._bootstrap>,82,remove,20,1.0919e-05,1.4819000000000002e-05
+v2-class,<frozen importlib._bootstrap>,124,setdefault,20,2.3258e-05,5.5480000000000004e-05
+v2-class,<frozen importlib._bootstrap_external>,1488,_path_hooks,2,1.5027e-05,7.9009e-05
+v2-class,<frozen importlib._bootstrap_external>,1552,find_spec,15,9.929000000000001e-06,0.001333708
+v2-class,<frozen importlib._bootstrap>,162,__enter__,20,1.6619e-05,7.599600000000001e-05
+v2-class,<frozen importlib._bootstrap>,232,__init__,18,1.3757e-05,1.72e-05
+v2-class,<frozen importlib._bootstrap_external>,190,_path_abspath,9,2.971e-06,8.3e-06
+v2-class,<frozen importlib._bootstrap>,1158,create_module,1,9.600000000000001e-07,1.6290000000000002e-06
+v2-class,<frozen _collections_abc>,108,_check_methods,1,3.22e-06,3.22e-06
+v2-class,<frozen importlib._bootstrap>,416,__enter__,18,1.5253000000000001e-05,0.00023298800000000003
+v2-class,<frozen importlib._bootstrap>,645,parent,13,4.3700000000000005e-06,6.022e-06
+v2-class,<frozen codecs>,322,decode,16817,0.00528511,0.054497243
+v2-class,<frozen importlib._bootstrap_external>,1021,exec_module,7,1.4172000000000001e-05,0.014351439
+v3-slots,~,0,<method 'find' of 'bytearray' objects>,20,2.9400000000000002e-06,2.9400000000000002e-06
+v3-slots,~,0,<method 'translate' of 'bytearray' objects>,4,1.5300000000000002e-06,1.5300000000000002e-06
+v3-slots,~,0,<method 'append' of 'list' objects>,103,1.395e-05,1.395e-05
+v3-slots,~,0,<method 'extend' of 'list' objects>,12,6.766e-06,9.839e-06
+v3-slots,~,0,<method 'pop' of 'list' objects>,22,3.91e-06,3.91e-06
+v3-slots,~,0,<method 'remove' of 'list' objects>,20,3.1600000000000002e-06,3.1600000000000002e-06
+v3-slots,~,0,<built-in method from_bytes>,21,3.99e-06,3.99e-06
+v3-slots,~,0,<method 'get' of 'dict' objects>,10000058,1.14399891,1.14399891
+v3-slots,~,0,<method 'pop' of 'dict' objects>,12,3.75e-06,3.75e-06
+v3-slots,~,0,<method 'items' of 'dict' objects>,2,5.1e-07,5.1e-07
+v3-slots,~,0,<method 'update' of 'dict' objects>,3,1.19e-06,1.19e-06
+v3-slots,~,0,<built-in method fromkeys>,2,1.3100000000000002e-06,1.3100000000000002e-06
+v3-slots,~,0,<built-in method __new__ of type object at 0x136d320>,22,2.6099000000000002e-05,2.6099000000000002e-05
+v3-slots,~,0,<method 'replace' of 'str' objects>,1,7.4e-07,7.4e-07
+v3-slots,~,0,<method 'split' of 'str' objects>,1,6.3e-07,6.3e-07
+v3-slots,~,0,<method 'join' of 'str' objects>,298,4.287e-05,4.287e-05
+v3-slots,~,0,<method 'rfind' of 'str' objects>,14,2.4100000000000002e-06,2.4100000000000002e-06
+v3-slots,~,0,<method 'rstrip' of 'str' objects>,580,5.4760000000000004e-05,5.4760000000000004e-05
+v3-slots,~,0,<method 'rpartition' of 'str' objects>,10000099,1.1626491220000001,1.1626491220000001
+v3-slots,~,0,<method 'startswith' of 'str' objects>,13,3.1090000000000002e-06,3.1090000000000002e-06
+v3-slots,~,0,<method 'endswith' of 'str' objects>,7,1.2000000000000002e-06,1.2000000000000002e-06
+v3-slots,~,0,<built-in method builtins.__build_class__>,18,0.00019859,0.00052393
+v3-slots,~,0,<built-in method builtins.__import__>,2,2.2e-06,2.478e-05
+v3-slots,~,0,<built-in method builtins.abs>,1233,8.111e-05,8.111e-05
+v3-slots,~,0,<built-in method builtins.callable>,1,4.3e-07,4.3e-07
+v3-slots,~,0,<built-in method builtins.chr>,32,2.91e-06,2.91e-06
+v3-slots,~,0,<built-in method builtins.exec>,9,3.3060000000000005e-05,12.938443069000002
+v3-slots,~,0,<built-in method builtins.getattr>,82,1.632e-05,1.632e-05
+v3-slots,~,0,<built-in method builtins.hasattr>,26,9.15e-06,9.15e-06
+v3-slots,~,0,<built-in method builtins.isinstance>,119,1.6539000000000002e-05,1.6539000000000002e-05
+v3-slots,~,0,<built-in method builtins.len>,153,1.965e-05,2.084e-05
+v3-slots,~,0,<built-in method builtins.max>,14,7.860000000000001e-06,1.705e-05
+v3-slots,~,0,<built-in method builtins.min>,8,1.3300000000000002e-06,1.3300000000000002e-06
+v3-slots,~,0,<built-in method builtins.ord>,6,8.4e-07,8.4e-07
+v3-slots,~,0,<built-in method builtins.print>,411,0.0004355,0.0004355
+v3-slots,~,0,<built-in method builtins.round>,10000000,0.929670874,0.929670874
+v3-slots,~,0,<built-in method builtins.setattr>,20,6.24e-06,6.24e-06
+v3-slots,~,0,<built-in method builtins.sorted>,1,7.795000000000001e-05,7.795000000000001e-05
+v3-slots,~,0,<built-in method _imp.acquire_lock>,87,9.491000000000001e-06,9.491000000000001e-06
+v3-slots,~,0,<built-in method _imp.release_lock>,87,1.0782000000000001e-05,1.0782000000000001e-05
+v3-slots,~,0,<built-in method _imp.find_frozen>,16,6.851e-06,6.851e-06
+v3-slots,~,0,<built-in method _imp.get_frozen_object>,1,9.854e-05,9.854e-05
+v3-slots,~,0,<built-in method _imp.create_builtin>,2,1.466e-05,1.466e-05
+v3-slots,~,0,<built-in method _imp.is_builtin>,18,1.3650000000000001e-05,1.3650000000000001e-05
+v3-slots,~,0,<built-in method _imp.exec_builtin>,2,1.827e-05,1.827e-05
+v3-slots,~,0,<built-in method _imp._fix_co_filename>,7,1.7700000000000002e-06,1.7700000000000002e-06
+v3-slots,~,0,<built-in method marshal.loads>,7,0.0006610300000000001,0.0006610300000000001
+v3-slots,~,0,<built-in method sys.exit>,1,4.090000000000001e-06,4.090000000000001e-06
+v3-slots,~,0,<built-in method sys.intern>,3,7.6e-07,7.6e-07
+v3-slots,~,0,<method 'disable' of '_lsprof.Profiler' objects>,1,3.0330000000000003e-05,3.0330000000000003e-05
+v3-slots,~,0,<built-in method posix.stat>,76,0.00031341,0.00031341
+v3-slots,~,0,<built-in method posix.listdir>,2,0.00014281,0.00014281
+v3-slots,~,0,<built-in method posix._path_splitroot_ex>,1,4.180000000000001e-06,4.180000000000001e-06
+v3-slots,~,0,<built-in method posix.fspath>,22,3.3800000000000002e-06,3.3800000000000002e-06
+v3-slots,~,0,<built-in method _codecs.utf_8_decode>,16817,0.048900816,0.048900816
+v3-slots,~,0,<built-in method _io.open>,1,2.2400000000000002e-05,5.521e-05
+v3-slots,~,0,<built-in method _io.text_encoding>,1,4.1000000000000004e-07,4.1000000000000004e-07
+v3-slots,~,0,<built-in method _io.open_code>,7,0.00014689,0.00014689
+v3-slots,~,0,<method '__exit__' of '_io._IOBase' objects>,8,5.0089e-05,5.0089e-05
+v3-slots,~,0,<method 'read' of '_io.BufferedReader' objects>,7,0.0001055,0.0001055
+v3-slots,~,0,<built-in method _sre.compile>,2,1.99e-06,1.99e-06
+v3-slots,~,0,<built-in method _thread.allocate_lock>,18,3.6000000000000003e-06,3.6000000000000003e-06
+v3-slots,~,0,<built-in method _thread.get_ident>,40,5.57e-06,5.57e-06
+v3-slots,~,0,<method '__exit__' of '_thread.RLock' objects>,40,6.729e-06,6.729e-06
+v3-slots,~,0,<built-in method _weakref._remove_dead_weakref>,20,4.439e-06,4.439e-06
+v3-slots,~,0,<built-in method _abc._abc_init>,1,9.71e-06,9.71e-06
+v3-slots,~,0,<built-in method _abc._abc_register>,1,1.26e-06,8.13e-06
+v3-slots,~,0,<built-in method _abc._abc_subclasscheck>,1,2.43e-06,5.9600000000000005e-06
+v3-slots,<frozen importlib._bootstrap>,1240,_find_spec,18,6.5863e-05,0.0013023400000000001
+v3-slots,<frozen importlib._bootstrap_external>,694,_classify_pyc,7,9.47e-06,2.036e-05
+v3-slots,<frozen zipimport>,68,__init__,2,1.1231000000000001e-05,2.7950000000000002e-05
+v3-slots,<frozen importlib._bootstrap>,372,release,20,2.9990000000000003e-05,4.6830000000000004e-05
+v3-slots,<frozen importlib._bootstrap>,304,acquire,20,5.5822e-05,0.00017241
+v3-slots,<frozen importlib._bootstrap>,426,_get_module_lock,20,4.1509000000000005e-05,6.342e-05
+v3-slots,<frozen importlib._bootstrap>,662,spec_from_loader,3,7.1200000000000004e-06,1.338e-05
+v3-slots,<frozen importlib._bootstrap>,733,_init_module_attrs,10,2.6890000000000002e-05,0.00011882
+v3-slots,<frozen importlib._bootstrap_external>,1676,_fill_cache,2,6.34e-06,0.00015037
+v3-slots,<frozen importlib._bootstrap>,911,_load_unlocked,10,2.6680000000000002e-05,0.0037551800000000003
+v3-slots,<frozen importlib._bootstrap>,1306,_find_and_load_unlocked,18,3.714e-05,0.004135189
+v3-slots,<frozen importlib._bootstrap>,1103,_resolve_filename,1,2.55e-06,3.9e-06
+v3-slots,<frozen importlib._bootstrap>,1407,_handle_fromlist,1,1.0000000000000002e-06,1.3e-06
+v3-slots,<frozen importlib._bootstrap_external>,1215,get_data,7,1.682e-05,0.00030255
+v3-slots,<frozen importlib._bootstrap>,1358,_find_and_load,18,6.5771e-05,0.00423716
+v3-slots,<frozen importlib._bootstrap_external>,509,cache_from_source,14,3.168e-05,9.207e-05
+v3-slots,<frozen importlib._bootstrap_external>,830,spec_from_file_location,7,1.598e-05,2.4840000000000003e-05
+v3-slots,<frozen importlib._bootstrap_external>,1523,_get_spec,15,5.6240000000000004e-05,0.0011279200000000001
+v3-slots,<frozen importlib._bootstrap_external>,1094,get_code,7,4.11e-05,0.00112911
+v3-slots,<frozen importlib._bootstrap_external>,1625,find_spec,55,0.00020972000000000002,0.0009659000000000001
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/__init__.py,330,_compile,2,1.463e-05,0.00028878000000000004
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,954,fix_flags,2,1.94e-06,2.1400000000000003e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/enum.py,1158,__new__,2,1.23e-06,1.23e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,970,parse,2,1.184e-05,0.00011679000000000001
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_abc.py,403,PathBase,1,1.252e-05,1.252e-05
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,743,compile,2,1.291e-05,0.00025262
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,214,_compile_charset,4,4.1100000000000005e-06,5.760000000000001e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,470,_get_charset_prefix,2,2.5800000000000003e-06,3.4700000000000002e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,439,_get_literal_prefix,4,6.910000000000001e-06,9.12e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,239,__next,16,6.26e-06,6.26e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,177,getwidth,6,6.72e-06,8.050000000000001e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,451,_parse_sub,4,2.1930000000000002e-05,9.721e-05
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,37,_compile,4,1.756e-05,3.926e-05
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,514,_compile_info,2,1.914e-05,6.578000000000001e-05
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,241,_optimize_charset,4,1.879e-05,3.9670000000000005e-05
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,511,_parse,4,3.455e-05,7.694e-05
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/glob.py,1,<module>,1,1.9770000000000002e-05,0.00056359
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,257,_parse_path,1,7.840000000000001e-06,1.341e-05
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_abc.py,101,PurePathBase,1,8.98e-06,8.98e-06
+v3-slots,<frozen ntpath>,1,<module>,1,4.1400000000000003e-05,0.0007356000000000001
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,482,Path,1,0.00022534,0.0002269
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,117,__init__,1,2.6e-06,3.7e-06
+v3-slots,/mnt/agents/output/Python-2026-solutions/versions/v3-slots/main.py,28,main,1,0.0018384900000000001,12.934139629
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,59,PurePath,1,1.2600000000000001e-05,1.2600000000000001e-05
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,1,<module>,1,1.696e-05,0.00168793
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,1,<module>,1,1.166e-05,5.3790000000000005e-05
+v3-slots,/mnt/agents/output/Python-2026-solutions/versions/v3-slots/main.py,1,<module>,1,4.808e-05,12.938430259
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,277,_raw_path,1,8.100000000000001e-07,1.24e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,212,_processoptions,1,3.2e-07,3.2e-07
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,498,__init__,1,2.47e-06,6.17e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,518,deprecated,1,2.8500000000000002e-06,2.8500000000000002e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/fnmatch.py,1,<module>,1,1.097e-05,3.18e-05
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,505,__new__,1,1.08e-06,1.4900000000000001e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,30,_PathParents,1,9.200000000000001e-07,9.200000000000001e-07
+v3-slots,/mnt/agents/output/Python-2026-solutions/versions/v3-slots/stats.py,21,__init__,411,3.8440000000000005e-05,3.8440000000000005e-05
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,420,WarningMessage,1,5.2e-07,5.2e-07
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,462,PurePosixPath,1,6.2e-07,6.2e-07
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,472,PureWindowsPath,1,4.4e-07,4.4e-07
+v3-slots,/mnt/agents/output/Python-2026-solutions/versions/v3-slots/stats.py,11,rounded_mean_tenths,411,5.097e-05,5.097e-05
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,227,__str__,1,8.370000000000001e-06,2.9440000000000003e-05
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,207,_OptionError,1,4.4e-07,4.4e-07
+v3-slots,/mnt/agents/output/Python-2026-solutions/versions/v3-slots/stats.py,4,format_tenths,1233,0.00033120000000000003,0.00041231000000000004
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,442,catch_warnings,1,1.24e-06,1.24e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,289,drive,1,4.41e-06,1.906e-05
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,298,root,1,1.3e-07,1.3e-07
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,307,_tail,1,1.3e-07,1.3e-07
+v3-slots,/mnt/agents/output/Python-2026-solutions/versions/v3-slots/stats.py,27,update,9999589,1.404369849,1.404369849
+v3-slots,/mnt/agents/output/Python-2026-solutions/versions/v3-slots/stats.py,61,__repr__,411,0.00025869,0.0007219700000000001
+v3-slots,/mnt/agents/output/Python-2026-solutions/versions/v3-slots/stats.py,16,StationStats,1,2.8500000000000002e-06,2.8500000000000002e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,839,PosixPath,1,2.29e-06,2.29e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,851,WindowsPath,1,7.200000000000001e-07,7.200000000000001e-07
+v3-slots,/mnt/agents/output/Python-2026-solutions/versions/v3-slots/stats.py,1,<module>,1,1.5e-06,2.3950000000000003e-05
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,166,__fspath__,1,1.43e-06,3.087e-05
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,529,open,1,4.540000000000001e-06,6.016000000000001e-05
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,230,__init__,2,3.58e-06,4.96e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,112,__init__,4,8.000000000000001e-07,8.000000000000001e-07
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,163,__len__,4,1.19e-06,1.6000000000000001e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,292,tell,8,2.1800000000000003e-06,3.0200000000000003e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/glob.py,554,_StringGlobber,1,7.97e-06,7.97e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/glob.py,358,_Globber,1,7.000000000000001e-06,7.000000000000001e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,237,_format_parsed_parts,1,1.4900000000000001e-06,1.7500000000000002e-06
+v3-slots,/mnt/agents/output/Python-2026-solutions/versions/v3-slots/main.py,14,collect_stats,1,5.839232308000001,12.931057949000001
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_abc.py,1,<module>,1,1.4060000000000001e-05,0.00096383
+v3-slots,<frozen os>,1127,__subclasshook__,1,1.7100000000000001e-06,3.53e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/functools.py,677,cache,1,1.15e-06,9.49e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,97,closegroup,2,3e-06,7.680000000000001e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_abc.py,55,ParserBase,1,3.74e-06,3.74e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/__init__.py,1,<module>,1,9.440000000000001e-06,0.00338456
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,76,__init__,2,6.4e-07,6.4e-07
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/functools.py,544,decorating_function,3,6.87e-06,3.056e-05
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/__init__.py,287,compile,2,2.8900000000000003e-06,0.00029167
+v3-slots,/mnt/agents/output/Python-2026-solutions/versions/v3-slots/main.py,9,parse_tenths,10000000,2.397049086,3.32671996
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,31,_combine_flags,6,1.87e-06,1.87e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,573,isstring,4,1.08e-06,1.54e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,82,groups,8,1.59e-06,2.24e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,167,__getitem__,8,4.75e-06,5.71e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,431,_get_iscased,6,1.02e-06,1.02e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,576,_code,2,1.344e-05,0.00011873000000000001
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,175,append,4,1.21e-06,1.76e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,255,match,16,2.79e-06,5.91e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,260,get,12,3.13e-06,5.1e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,448,_uniq,2,2.77e-06,4.08e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_abc.py,48,UnsupportedOperation,1,4.2e-07,4.2e-07
+v3-slots,<frozen importlib._bootstrap>,1014,is_package,2,3.1e-07,3.1e-07
+v3-slots,<frozen importlib._bootstrap_external>,71,_relax_case,55,4.58e-06,4.58e-06
+v3-slots,<frozen importlib._bootstrap_external>,1018,create_module,7,8.000000000000001e-07,8.000000000000001e-07
+v3-slots,<frozen importlib._bootstrap>,480,_call_with_frames_removed,30,1.374e-05,0.0034152910000000004
+v3-slots,<frozen codecs>,263,__init__,1,2.3000000000000002e-07,2.3000000000000002e-07
+v3-slots,<frozen abc>,110,register,1,9.600000000000001e-07,9.090000000000001e-06
+v3-slots,<frozen abc>,121,__subclasscheck__,1,9.100000000000001e-07,6.87e-06
+v3-slots,<frozen importlib._bootstrap>,445,cb,18,1.4950000000000001e-05,2.2210000000000002e-05
+v3-slots,<frozen importlib._bootstrap>,491,_verbose_message,288,2.7040000000000002e-05,2.7040000000000002e-05
+v3-slots,<frozen importlib._bootstrap>,1128,find_spec,16,1.3248000000000001e-05,3.2919e-05
+v3-slots,<frozen importlib._bootstrap>,79,__init__,20,1.0541000000000001e-05,1.0541000000000001e-05
+v3-slots,<frozen importlib._bootstrap>,48,_new_module,8,5.9e-06,5.9e-06
+v3-slots,<frozen importlib._bootstrap_external>,145,_path_stat,76,2.9440000000000003e-05,0.00034285
+v3-slots,<frozen importlib._bootstrap_external>,185,_path_isabs,9,3.582e-06,5.471000000000001e-06
+v3-slots,<frozen importlib._bootstrap>,420,__exit__,18,7.080000000000001e-06,4.877e-05
+v3-slots,<frozen importlib._bootstrap>,997,exec_module,2,1.4200000000000002e-06,2.0980000000000002e-05
+v3-slots,<frozen importlib._bootstrap>,1222,__enter__,49,1.0298e-05,1.5239000000000001e-05
+v3-slots,<frozen importlib._bootstrap>,1226,__exit__,49,1.1769e-05,1.791e-05
+v3-slots,<frozen importlib._bootstrap_external>,1605,<genexpr>,16,3.073e-06,3.073e-06
+v3-slots,<frozen importlib._bootstrap>,463,_lock_unlock_module,2,2.64e-06,2.258e-05
+v3-slots,<frozen importlib._bootstrap>,599,__init__,18,4.7300000000000005e-06,4.7300000000000005e-06
+v3-slots,<frozen importlib._bootstrap>,632,cached,14,5.5200000000000005e-06,7.677e-05
+v3-slots,<frozen importlib._bootstrap_external>,639,_get_cached,7,1.0860000000000001e-05,7.125000000000001e-05
+v3-slots,<frozen importlib._bootstrap_external>,727,_validate_timestamp_pyc,7,6.43e-06,1.578e-05
+v3-slots,<frozen importlib._bootstrap_external>,779,_compile_bytecode,7,1.269e-05,0.0006772000000000001
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/enum.py,696,__call__,2,3.9300000000000005e-06,5.1600000000000006e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/functools.py,36,update_wrapper,3,1.2120000000000001e-05,2.3690000000000002e-05
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/enum.py,1609,__and__,2,6.79e-06,1.677e-05
+v3-slots,<frozen importlib._bootstrap>,1171,exec_module,1,1.35e-06,0.0008404100000000001
+v3-slots,<frozen importlib._bootstrap_external>,131,_path_join,283,0.00015327,0.00024782
+v3-slots,<frozen importlib._bootstrap_external>,671,_check_name_wrapper,7,5.91e-06,6.63e-06
+v3-slots,<frozen importlib._bootstrap>,173,__exit__,20,6.130000000000001e-06,9.29e-06
+v3-slots,<frozen importlib._bootstrap>,501,_requires_builtin_wrapper,2,4.31e-06,4.620000000000001e-06
+v3-slots,<frozen importlib._bootstrap_external>,89,_unpack_uint32,21,1.23e-05,1.862e-05
+v3-slots,<frozen importlib._bootstrap_external>,169,_path_isdir,2,1.8200000000000002e-06,9.05e-06
+v3-slots,<frozen importlib._bootstrap_external>,1234,path_stats,7,3.57e-06,3.1530000000000005e-05
+v3-slots,<frozen importlib._bootstrap_external>,1717,path_hook_for_FileFinder,2,6.331e-06,3.6530000000000004e-05
+v3-slots,<frozen importlib._bootstrap_external>,1501,_path_importer_cache,67,1.6931e-05,9.672000000000001e-05
+v3-slots,<frozen importlib._bootstrap_external>,1599,__init__,2,9.799e-06,2.1149e-05
+v3-slots,<frozen importlib._bootstrap>,989,create_module,2,1.7500000000000002e-06,1.798e-05
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,389,_mk_bitmap,4,1.285e-05,1.4880000000000002e-05
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/enum.py,1591,_get_value,6,3.39e-06,4.8200000000000004e-06
+v3-slots,<frozen importlib._bootstrap>,806,module_from_spec,10,1.664e-05,0.00016315
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/functools.py,504,lru_cache,3,5.03e-06,5.940000000000001e-06
+v3-slots,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,85,opengroup,2,2.2e-06,3.75e-06
+v3-slots,<frozen importlib._bootstrap>,74,__new__,20,1.923e-05,2.4659000000000002e-05
+v3-slots,<frozen importlib._bootstrap_external>,139,<genexpr>,28,6.78e-06,9.19e-06
+v3-slots,<frozen abc>,105,__new__,1,2.35e-06,3.232e-05
+v3-slots,<frozen codecs>,312,__init__,1,1.7100000000000001e-06,1.94e-06
+v3-slots,<frozen importlib._bootstrap>,158,__init__,20,2.51e-06,2.51e-06
+v3-slots,<frozen importlib._bootstrap>,412,__init__,18,2.911e-06,2.911e-06
+v3-slots,<frozen importlib._bootstrap>,653,has_location,10,1.28e-06,1.28e-06
+v3-slots,<frozen importlib._bootstrap_external>,164,_path_isfile,10,4.5500000000000005e-06,7.016e-05
+v3-slots,<frozen importlib._bootstrap_external>,1185,__init__,7,1.03e-06,1.03e-06
+v3-slots,<frozen importlib._bootstrap_external>,1210,get_filename,7,7.200000000000001e-07,7.200000000000001e-07
+v3-slots,<frozen importlib._bootstrap_external>,1620,_get_spec,7,1.2460000000000001e-05,3.833e-05
+v3-slots,<frozen importlib._bootstrap>,982,find_spec,18,7.74e-06,3.141e-05
+v3-slots,<frozen importlib._bootstrap_external>,137,_path_split,14,1.735e-05,3.44e-05
+v3-slots,<frozen importlib._bootstrap_external>,155,_path_is_mode_type,12,6.36e-06,7.284e-05
+v3-slots,<frozen importlib._bootstrap>,82,remove,20,1.0840000000000001e-05,1.5279e-05
+v3-slots,<frozen importlib._bootstrap>,124,setdefault,20,2.423e-05,5.9430000000000005e-05
+v3-slots,<frozen importlib._bootstrap_external>,1488,_path_hooks,2,1.5309000000000002e-05,7.9789e-05
+v3-slots,<frozen importlib._bootstrap_external>,1552,find_spec,15,1.1079e-05,0.0011389990000000001
+v3-slots,<frozen importlib._bootstrap>,162,__enter__,20,1.764e-05,8.066e-05
+v3-slots,<frozen importlib._bootstrap>,232,__init__,18,1.344e-05,1.704e-05
+v3-slots,<frozen importlib._bootstrap_external>,190,_path_abspath,9,3.31e-06,8.781000000000001e-06
+v3-slots,<frozen importlib._bootstrap>,1158,create_module,1,8.100000000000001e-07,1.4000000000000001e-06
+v3-slots,<frozen _collections_abc>,108,_check_methods,1,1.8200000000000002e-06,1.8200000000000002e-06
+v3-slots,<frozen importlib._bootstrap>,416,__enter__,18,1.4750000000000001e-05,0.00023578000000000002
+v3-slots,<frozen importlib._bootstrap>,645,parent,13,4.13e-06,5.860000000000001e-06
+v3-slots,<frozen codecs>,322,decode,16817,0.005099223,0.05400003900000001
+v3-slots,<frozen importlib._bootstrap_external>,1021,exec_module,7,1.3800000000000002e-05,0.0036910500000000004
+v4-bytes,~,0,<method 'find' of 'bytearray' objects>,20,2.6200000000000003e-06,2.6200000000000003e-06
+v4-bytes,~,0,<method 'translate' of 'bytearray' objects>,4,1.35e-06,1.35e-06
+v4-bytes,~,0,<method 'decode' of 'bytes' objects>,411,0.0022826300000000003,0.0022826300000000003
+v4-bytes,~,0,<method 'rpartition' of 'bytes' objects>,10000000,1.1707683500000001,1.1707683500000001
+v4-bytes,~,0,<method 'append' of 'list' objects>,103,1.4550000000000001e-05,1.4550000000000001e-05
+v4-bytes,~,0,<method 'extend' of 'list' objects>,12,7.5600000000000005e-06,9.88e-06
+v4-bytes,~,0,<method 'pop' of 'list' objects>,22,3.89e-06,3.89e-06
+v4-bytes,~,0,<method 'remove' of 'list' objects>,20,3.5500000000000003e-06,3.5500000000000003e-06
+v4-bytes,~,0,<built-in method from_bytes>,21,4.2000000000000004e-06,4.2000000000000004e-06
+v4-bytes,~,0,<method 'get' of 'dict' objects>,10000058,1.190832487,1.190832487
+v4-bytes,~,0,<method 'pop' of 'dict' objects>,12,4.6300000000000006e-06,4.6300000000000006e-06
+v4-bytes,~,0,<method 'items' of 'dict' objects>,2,4.7000000000000005e-07,4.7000000000000005e-07
+v4-bytes,~,0,<method 'update' of 'dict' objects>,3,8.5e-07,8.5e-07
+v4-bytes,~,0,<built-in method fromkeys>,2,1.24e-06,1.24e-06
+v4-bytes,~,0,<built-in method __new__ of type object at 0x136d320>,22,2.313e-05,2.313e-05
+v4-bytes,~,0,<method 'replace' of 'str' objects>,1,4.2e-07,4.2e-07
+v4-bytes,~,0,<method 'split' of 'str' objects>,1,1.0900000000000002e-06,1.0900000000000002e-06
+v4-bytes,~,0,<method 'join' of 'str' objects>,298,4.5470000000000003e-05,4.5470000000000003e-05
+v4-bytes,~,0,<method 'rfind' of 'str' objects>,14,2.0500000000000003e-06,2.0500000000000003e-06
+v4-bytes,~,0,<method 'rstrip' of 'str' objects>,580,5.5820000000000004e-05,5.5820000000000004e-05
+v4-bytes,~,0,<method 'rpartition' of 'str' objects>,99,1.5850000000000002e-05,1.5850000000000002e-05
+v4-bytes,~,0,<method 'startswith' of 'str' objects>,13,2.7500000000000004e-06,2.7500000000000004e-06
+v4-bytes,~,0,<method 'endswith' of 'str' objects>,7,1.4200000000000002e-06,1.4200000000000002e-06
+v4-bytes,~,0,<built-in method builtins.__build_class__>,18,0.00022163,0.0004992800000000001
+v4-bytes,~,0,<built-in method builtins.__import__>,2,1.85e-06,2.493e-05
+v4-bytes,~,0,<built-in method builtins.abs>,1233,8.4509e-05,8.4509e-05
+v4-bytes,~,0,<built-in method builtins.callable>,1,1.6e-07,1.6e-07
+v4-bytes,~,0,<built-in method builtins.chr>,32,3.14e-06,3.14e-06
+v4-bytes,~,0,<built-in method builtins.exec>,9,3.567e-05,12.931160729
+v4-bytes,~,0,<built-in method builtins.getattr>,82,1.467e-05,1.467e-05
+v4-bytes,~,0,<built-in method builtins.hasattr>,26,6.54e-06,6.54e-06
+v4-bytes,~,0,<built-in method builtins.isinstance>,119,1.463e-05,1.463e-05
+v4-bytes,~,0,<built-in method builtins.len>,153,1.948e-05,2.044e-05
+v4-bytes,~,0,<built-in method builtins.max>,14,7.8e-06,1.6530000000000003e-05
+v4-bytes,~,0,<built-in method builtins.min>,8,1.35e-06,1.35e-06
+v4-bytes,~,0,<built-in method builtins.ord>,6,8.100000000000001e-07,8.100000000000001e-07
+v4-bytes,~,0,<built-in method builtins.print>,411,0.0026589400000000003,0.0026589400000000003
+v4-bytes,~,0,<built-in method builtins.round>,10000000,0.9355415690000001,0.9355415690000001
+v4-bytes,~,0,<built-in method builtins.setattr>,20,4.17e-06,4.17e-06
+v4-bytes,~,0,<built-in method builtins.sorted>,1,5.5860000000000004e-05,5.5860000000000004e-05
+v4-bytes,~,0,<built-in method _imp.acquire_lock>,87,9.820000000000001e-06,9.820000000000001e-06
+v4-bytes,~,0,<built-in method _imp.release_lock>,87,1.058e-05,1.058e-05
+v4-bytes,~,0,<built-in method _imp.find_frozen>,16,5.850000000000001e-06,5.850000000000001e-06
+v4-bytes,~,0,<built-in method _imp.get_frozen_object>,1,8.1e-05,8.1e-05
+v4-bytes,~,0,<built-in method _imp.create_builtin>,2,1.234e-05,1.234e-05
+v4-bytes,~,0,<built-in method _imp.is_builtin>,18,9.940000000000001e-06,9.940000000000001e-06
+v4-bytes,~,0,<built-in method _imp.exec_builtin>,2,1.285e-05,1.285e-05
+v4-bytes,~,0,<built-in method _imp._fix_co_filename>,7,1.7800000000000001e-06,1.7800000000000001e-06
+v4-bytes,~,0,<built-in method marshal.loads>,7,0.00051756,0.00051756
+v4-bytes,~,0,<built-in method sys.exit>,1,3.79e-06,3.79e-06
+v4-bytes,~,0,<built-in method sys.intern>,3,2.46e-06,2.46e-06
+v4-bytes,~,0,<method 'disable' of '_lsprof.Profiler' objects>,1,2.674e-05,2.674e-05
+v4-bytes,~,0,<built-in method posix.stat>,76,0.00024903,0.00024903
+v4-bytes,~,0,<built-in method posix.listdir>,2,0.00010857000000000001,0.00010857000000000001
+v4-bytes,~,0,<built-in method posix._path_splitroot_ex>,1,5.27e-06,5.27e-06
+v4-bytes,~,0,<built-in method posix.fspath>,22,3.1600000000000002e-06,3.1600000000000002e-06
+v4-bytes,~,0,<built-in method _io.open>,1,1.9790000000000002e-05,7.484000000000001e-05
+v4-bytes,~,0,<built-in method _io.open_code>,7,0.009159789,0.009159789
+v4-bytes,~,0,<method '__exit__' of '_io._IOBase' objects>,8,5.6630000000000005e-05,5.6630000000000005e-05
+v4-bytes,~,0,<method 'read' of '_io.BufferedReader' objects>,7,8.162000000000001e-05,8.162000000000001e-05
+v4-bytes,~,0,<built-in method _sre.compile>,2,1.2700000000000001e-06,1.2700000000000001e-06
+v4-bytes,~,0,<built-in method _thread.allocate_lock>,18,2.6600000000000004e-06,2.6600000000000004e-06
+v4-bytes,~,0,<built-in method _thread.get_ident>,40,5.64e-06,5.64e-06
+v4-bytes,~,0,<method '__exit__' of '_thread.RLock' objects>,40,7.340000000000001e-06,7.340000000000001e-06
+v4-bytes,~,0,<built-in method _weakref._remove_dead_weakref>,20,3.6400000000000003e-06,3.6400000000000003e-06
+v4-bytes,~,0,<built-in method _abc._abc_init>,1,4.69e-06,4.69e-06
+v4-bytes,~,0,<built-in method _abc._abc_register>,1,9.400000000000001e-07,6.030000000000001e-06
+v4-bytes,~,0,<built-in method _abc._abc_subclasscheck>,1,1.81e-06,4.31e-06
+v4-bytes,<frozen importlib._bootstrap>,1240,_find_spec,18,5.912e-05,0.0011688900000000001
+v4-bytes,<frozen importlib._bootstrap_external>,694,_classify_pyc,7,2.6090000000000003e-05,3.796e-05
+v4-bytes,<frozen zipimport>,68,__init__,2,8.220000000000001e-06,1.9810000000000002e-05
+v4-bytes,<frozen importlib._bootstrap>,372,release,20,3.529e-05,5.2730000000000005e-05
+v4-bytes,<frozen importlib._bootstrap>,304,acquire,20,4.9590000000000005e-05,0.00015256000000000002
+v4-bytes,<frozen importlib._bootstrap>,426,_get_module_lock,20,3.6190000000000004e-05,5.3750000000000005e-05
+v4-bytes,<frozen importlib._bootstrap>,662,spec_from_loader,3,4.890000000000001e-06,8.920000000000001e-06
+v4-bytes,<frozen importlib._bootstrap>,733,_init_module_attrs,10,2.582e-05,0.00010552
+v4-bytes,<frozen importlib._bootstrap_external>,1676,_fill_cache,2,4.38e-06,0.00011385
+v4-bytes,<frozen importlib._bootstrap>,911,_load_unlocked,10,2.7000000000000002e-05,0.012457689000000001
+v4-bytes,<frozen importlib._bootstrap>,1306,_find_and_load_unlocked,18,3.532e-05,0.012751749000000001
+v4-bytes,<frozen importlib._bootstrap>,1103,_resolve_filename,1,2.21e-06,2.8900000000000003e-06
+v4-bytes,<frozen importlib._bootstrap>,1407,_handle_fromlist,1,8.7e-07,1.23e-06
+v4-bytes,<frozen importlib._bootstrap_external>,1215,get_data,7,2.159e-05,0.009308129
+v4-bytes,<frozen importlib._bootstrap>,1358,_find_and_load,18,7.000000000000001e-05,0.012836089
+v4-bytes,<frozen importlib._bootstrap_external>,509,cache_from_source,14,2.797e-05,8.32e-05
+v4-bytes,<frozen importlib._bootstrap_external>,830,spec_from_file_location,7,1.361e-05,2.2360000000000003e-05
+v4-bytes,<frozen importlib._bootstrap_external>,1523,_get_spec,15,5.2940000000000005e-05,0.0010114100000000001
+v4-bytes,<frozen importlib._bootstrap_external>,1094,get_code,7,5.33e-05,0.010019649
+v4-bytes,<frozen importlib._bootstrap_external>,1625,find_spec,55,0.00021596,0.0008751000000000001
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/__init__.py,330,_compile,2,1.079e-05,0.00024955
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,954,fix_flags,2,1.13e-06,1.32e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/enum.py,1158,__new__,2,8.300000000000001e-07,8.300000000000001e-07
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,970,parse,2,7.82e-06,0.00010167000000000001
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_abc.py,403,PathBase,1,1.2460000000000001e-05,1.2460000000000001e-05
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,743,compile,2,1.449e-05,0.00022099
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,214,_compile_charset,4,3.62e-06,5.45e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,470,_get_charset_prefix,2,2.1000000000000002e-06,2.65e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,439,_get_literal_prefix,4,5.54e-06,7.100000000000001e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,239,__next,16,7.280000000000001e-06,7.280000000000001e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,177,getwidth,6,5.38e-06,6.730000000000001e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,451,_parse_sub,4,2.143e-05,8.843e-05
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,37,_compile,4,1.1750000000000001e-05,3.2040000000000005e-05
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,514,_compile_info,2,1.6760000000000002e-05,5.6160000000000004e-05
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,241,_optimize_charset,4,1.52e-05,3.5680000000000004e-05
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,511,_parse,4,2.871e-05,6.893e-05
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/glob.py,1,<module>,1,1.2590000000000001e-05,0.0004945
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,257,_parse_path,1,1.2750000000000002e-05,2.1570000000000002e-05
+v4-bytes,/mnt/agents/output/Python-2026-solutions/versions/v4-bytes/main.py,28,main,1,0.000402378,12.91826469
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_abc.py,101,PurePathBase,1,7.000000000000001e-06,7.000000000000001e-06
+v4-bytes,<frozen ntpath>,1,<module>,1,3.5350000000000005e-05,0.00072563
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,1,<module>,1,1.056e-05,4.9130000000000006e-05
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,1,<module>,1,1.2e-05,0.0015499600000000002
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,482,Path,1,0.00018872000000000002,0.00018952000000000002
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,117,__init__,1,4.78e-06,6.4000000000000006e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,59,PurePath,1,1.3150000000000001e-05,1.3150000000000001e-05
+v4-bytes,/mnt/agents/output/Python-2026-solutions/versions/v4-bytes/main.py,1,<module>,1,4.335e-05,12.931149149000001
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,277,_raw_path,1,1.0500000000000001e-06,1.3100000000000002e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,212,_processoptions,1,2.9000000000000003e-07,2.9000000000000003e-07
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,498,__init__,1,5e-06,1.1400000000000001e-05
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,518,deprecated,1,1.8800000000000002e-06,1.8800000000000002e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/fnmatch.py,1,<module>,1,7.95e-06,2.0960000000000003e-05
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,505,__new__,1,3.61e-06,4.4600000000000005e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,30,_PathParents,1,7.5e-07,7.5e-07
+v4-bytes,/mnt/agents/output/Python-2026-solutions/versions/v4-bytes/stats.py,21,__init__,411,3.849e-05,3.849e-05
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,420,WarningMessage,1,6.000000000000001e-07,6.000000000000001e-07
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,462,PurePosixPath,1,8.100000000000001e-07,8.100000000000001e-07
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,472,PureWindowsPath,1,4.3e-07,4.3e-07
+v4-bytes,/mnt/agents/output/Python-2026-solutions/versions/v4-bytes/stats.py,11,rounded_mean_tenths,411,5.0139e-05,5.0139e-05
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,227,__str__,1,1.4550000000000001e-05,4.775e-05
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,207,_OptionError,1,4.7000000000000005e-07,4.7000000000000005e-07
+v4-bytes,/mnt/agents/output/Python-2026-solutions/versions/v4-bytes/stats.py,4,format_tenths,1233,0.000337299,0.000421808
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/warnings.py,442,catch_warnings,1,1.19e-06,1.19e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,289,drive,1,7.25e-06,3.013e-05
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,298,root,1,5.6e-07,5.6e-07
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,307,_tail,1,1.5000000000000002e-07,1.5000000000000002e-07
+v4-bytes,/mnt/agents/output/Python-2026-solutions/versions/v4-bytes/stats.py,27,update,9999589,1.467083775,1.467083775
+v4-bytes,/mnt/agents/output/Python-2026-solutions/versions/v4-bytes/stats.py,61,__repr__,411,0.000256174,0.0007281210000000001
+v4-bytes,/mnt/agents/output/Python-2026-solutions/versions/v4-bytes/stats.py,16,StationStats,1,5.2e-06,5.2e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,839,PosixPath,1,7.6e-07,7.6e-07
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,851,WindowsPath,1,6.000000000000001e-07,6.000000000000001e-07
+v4-bytes,/mnt/agents/output/Python-2026-solutions/versions/v4-bytes/stats.py,1,<module>,1,4.32e-06,6.283e-05
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,166,__fspath__,1,7.3e-06,5.505e-05
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,529,open,1,3.8e-06,7.864e-05
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,230,__init__,2,2.4100000000000002e-06,3.57e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,112,__init__,4,6.5e-07,6.5e-07
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,163,__len__,4,9.600000000000001e-07,1.4200000000000002e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,292,tell,8,2.26e-06,3.23e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/glob.py,554,_StringGlobber,1,1.0510000000000001e-05,1.0510000000000001e-05
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/glob.py,358,_Globber,1,5.11e-06,5.11e-06
+v4-bytes,/mnt/agents/output/Python-2026-solutions/versions/v4-bytes/main.py,14,collect_stats,1,5.682551483,12.912120591
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_local.py,237,_format_parsed_parts,1,1.5500000000000002e-06,2.3600000000000003e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_abc.py,1,<module>,1,8.390000000000001e-06,0.0008018400000000001
+v4-bytes,<frozen os>,1127,__subclasshook__,1,1.2200000000000002e-06,2.5e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/functools.py,677,cache,1,9.600000000000001e-07,7.93e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,97,closegroup,2,2.79e-06,6.33e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_abc.py,55,ParserBase,1,2.9400000000000002e-06,2.9400000000000002e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/__init__.py,1,<module>,1,7.07e-06,0.0029500900000000003
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,76,__init__,2,5.3e-07,5.3e-07
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/functools.py,544,decorating_function,3,4.87e-06,2.25e-05
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/__init__.py,287,compile,2,3.94e-06,0.00025349000000000004
+v4-bytes,/mnt/agents/output/Python-2026-solutions/versions/v4-bytes/main.py,9,parse_tenths,10000000,2.4652271270000004,3.400768696
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,31,_combine_flags,6,1.1800000000000001e-06,1.1800000000000001e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,573,isstring,4,1.2900000000000001e-06,1.7700000000000002e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,82,groups,8,1.74e-06,2.43e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,167,__getitem__,8,2.8900000000000003e-06,4.08e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,431,_get_iscased,6,6.800000000000001e-07,6.800000000000001e-07
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,576,_code,2,1.273e-05,0.00010122000000000001
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,175,append,4,1.3600000000000001e-06,2.11e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,255,match,16,2.51e-06,6.69e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,260,get,12,3.13e-06,5.28e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,448,_uniq,2,2.19e-06,3.43e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/pathlib/_abc.py,48,UnsupportedOperation,1,4.4e-07,4.4e-07
+v4-bytes,<frozen importlib._bootstrap>,1014,is_package,2,1.7000000000000001e-07,1.7000000000000001e-07
+v4-bytes,<frozen importlib._bootstrap_external>,71,_relax_case,55,5.1700000000000005e-06,5.1700000000000005e-06
+v4-bytes,<frozen importlib._bootstrap_external>,1018,create_module,7,6.7e-07,6.7e-07
+v4-bytes,<frozen importlib._bootstrap>,480,_call_with_frames_removed,30,1.378e-05,0.0030241900000000004
+v4-bytes,<frozen abc>,110,register,1,9.200000000000001e-07,6.95e-06
+v4-bytes,<frozen abc>,121,__subclasscheck__,1,7.8e-07,5.09e-06
+v4-bytes,<frozen importlib._bootstrap>,445,cb,18,1.4950000000000001e-05,2.302e-05
+v4-bytes,<frozen importlib._bootstrap>,491,_verbose_message,288,2.697e-05,2.697e-05
+v4-bytes,<frozen importlib._bootstrap>,1128,find_spec,16,1.7500000000000002e-05,3.278e-05
+v4-bytes,<frozen importlib._bootstrap>,79,__init__,20,9.03e-06,9.03e-06
+v4-bytes,<frozen importlib._bootstrap>,48,_new_module,8,5.54e-06,5.54e-06
+v4-bytes,<frozen importlib._bootstrap_external>,145,_path_stat,76,1.9090000000000002e-05,0.00026812
+v4-bytes,<frozen importlib._bootstrap_external>,185,_path_isabs,9,3.43e-06,5.28e-06
+v4-bytes,<frozen importlib._bootstrap>,420,__exit__,18,8.51e-06,5.6300000000000006e-05
+v4-bytes,<frozen importlib._bootstrap>,997,exec_module,2,8.300000000000001e-07,1.4880000000000002e-05
+v4-bytes,<frozen importlib._bootstrap>,1222,__enter__,49,9.69e-06,1.4550000000000001e-05
+v4-bytes,<frozen importlib._bootstrap>,1226,__exit__,49,1.115e-05,1.692e-05
+v4-bytes,<frozen importlib._bootstrap_external>,1605,<genexpr>,16,2.3200000000000002e-06,2.3200000000000002e-06
+v4-bytes,<frozen importlib._bootstrap>,463,_lock_unlock_module,2,3.01e-06,2.3080000000000003e-05
+v4-bytes,<frozen importlib._bootstrap>,599,__init__,18,4.49e-06,4.49e-06
+v4-bytes,<frozen importlib._bootstrap>,632,cached,14,5.1e-06,6.378e-05
+v4-bytes,<frozen importlib._bootstrap_external>,639,_get_cached,7,9.04e-06,5.868e-05
+v4-bytes,<frozen importlib._bootstrap_external>,727,_validate_timestamp_pyc,7,7.6e-06,1.7060000000000003e-05
+v4-bytes,<frozen importlib._bootstrap_external>,779,_compile_bytecode,7,1.309e-05,0.00053449
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/enum.py,696,__call__,2,3.7300000000000003e-06,4.56e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/functools.py,36,update_wrapper,3,9.810000000000001e-06,1.7630000000000002e-05
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/enum.py,1609,__and__,2,5.37e-06,1.425e-05
+v4-bytes,<frozen importlib._bootstrap>,1171,exec_module,1,1.1100000000000002e-06,0.00081251
+v4-bytes,<frozen importlib._bootstrap_external>,131,_path_join,283,0.00016148,0.00025905000000000004
+v4-bytes,<frozen importlib._bootstrap_external>,671,_check_name_wrapper,7,5.58e-06,6.27e-06
+v4-bytes,<frozen importlib._bootstrap>,173,__exit__,20,5.91e-06,9.460000000000001e-06
+v4-bytes,<frozen importlib._bootstrap>,501,_requires_builtin_wrapper,2,2.5800000000000003e-06,2.7500000000000004e-06
+v4-bytes,<frozen importlib._bootstrap_external>,89,_unpack_uint32,21,1.2450000000000001e-05,1.923e-05
+v4-bytes,<frozen importlib._bootstrap_external>,169,_path_isdir,2,1.3e-06,8.35e-06
+v4-bytes,<frozen importlib._bootstrap_external>,1234,path_stats,7,3.5400000000000004e-06,2.515e-05
+v4-bytes,<frozen importlib._bootstrap_external>,1717,path_hook_for_FileFinder,2,4.25e-06,2.9740000000000003e-05
+v4-bytes,<frozen importlib._bootstrap_external>,1501,_path_importer_cache,67,1.3880000000000001e-05,7.488e-05
+v4-bytes,<frozen importlib._bootstrap_external>,1599,__init__,2,6.45e-06,1.7140000000000002e-05
+v4-bytes,<frozen importlib._bootstrap>,989,create_module,2,1.79e-06,1.5720000000000002e-05
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_compiler.py,389,_mk_bitmap,4,1.303e-05,1.4870000000000002e-05
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/enum.py,1591,_get_value,6,3.1500000000000003e-06,4.32e-06
+v4-bytes,<frozen importlib._bootstrap>,806,module_from_spec,10,1.503e-05,0.00014471000000000002
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/functools.py,504,lru_cache,3,4.15e-06,4.620000000000001e-06
+v4-bytes,/home/kimi/.local/share/uv/python/cpython-3.13.18-linux-x86_64-gnu/lib/python3.13/re/_parser.py,85,opengroup,2,1.63e-06,3.3e-06
+v4-bytes,<frozen importlib._bootstrap>,74,__new__,20,1.4370000000000001e-05,1.906e-05
+v4-bytes,<frozen importlib._bootstrap_external>,139,<genexpr>,28,6.68e-06,8.730000000000001e-06
+v4-bytes,<frozen abc>,105,__new__,1,1.5500000000000002e-06,2.383e-05
+v4-bytes,<frozen importlib._bootstrap>,158,__init__,20,2.33e-06,2.33e-06
+v4-bytes,<frozen importlib._bootstrap>,412,__init__,18,2.5e-06,2.5e-06
+v4-bytes,<frozen importlib._bootstrap>,653,has_location,10,1.23e-06,1.23e-06
+v4-bytes,<frozen importlib._bootstrap_external>,164,_path_isfile,10,4.26e-06,4.634e-05
+v4-bytes,<frozen importlib._bootstrap_external>,1185,__init__,7,9.800000000000001e-07,9.800000000000001e-07
+v4-bytes,<frozen importlib._bootstrap_external>,1210,get_filename,7,6.900000000000001e-07,6.900000000000001e-07
+v4-bytes,<frozen importlib._bootstrap_external>,1620,_get_spec,7,9.58e-06,3.292e-05
+v4-bytes,<frozen importlib._bootstrap>,982,find_spec,18,6.68e-06,2.3990000000000002e-05
+v4-bytes,<frozen importlib._bootstrap_external>,137,_path_split,14,1.148e-05,2.801e-05
+v4-bytes,<frozen importlib._bootstrap_external>,155,_path_is_mode_type,12,5.73e-06,4.9130000000000006e-05
+v4-bytes,<frozen importlib._bootstrap>,82,remove,20,9.790000000000001e-06,1.343e-05
+v4-bytes,<frozen importlib._bootstrap>,124,setdefault,20,2.1360000000000002e-05,4.945e-05
+v4-bytes,<frozen importlib._bootstrap_external>,1488,_path_hooks,2,1.145e-05,6.1000000000000005e-05
+v4-bytes,<frozen importlib._bootstrap_external>,1552,find_spec,15,1.0120000000000001e-05,0.00102153
+v4-bytes,<frozen importlib._bootstrap>,162,__enter__,20,1.616e-05,6.924000000000001e-05
+v4-bytes,<frozen importlib._bootstrap>,232,__init__,18,9.85e-06,1.251e-05
+v4-bytes,<frozen importlib._bootstrap_external>,190,_path_abspath,9,3.0300000000000002e-06,8.31e-06
+v4-bytes,<frozen importlib._bootstrap>,1158,create_module,1,8.000000000000001e-07,1.3600000000000001e-06
+v4-bytes,<frozen _collections_abc>,108,_check_methods,1,1.28e-06,1.28e-06
+v4-bytes,<frozen importlib._bootstrap>,416,__enter__,18,1.268e-05,0.00020386000000000002
+v4-bytes,<frozen importlib._bootstrap>,645,parent,13,4.360000000000001e-06,6.15e-06
+v4-bytes,<frozen importlib._bootstrap_external>,1021,exec_module,7,1.618e-05,0.012405329000000001
