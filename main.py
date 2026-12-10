@@ -1,34 +1,22 @@
-"""Версия 1: текстовое чтение, float и статистика в словарях/списках."""
+"""Версия 2: текстовое чтение и класс StationStats."""
 
 import sys
 from pathlib import Path
 
-
-def format_tenths(value: int) -> str:
-    sign = "-" if value < 0 else ""
-    absolute = abs(value)
-    return f"{sign}{absolute // 10}.{absolute % 10}"
+from stats import StationStats
 
 
-def rounded_mean_tenths(total: int, count: int) -> int:
-    return (2 * total + count) // (2 * count)
-
-
-def collect_stats(path: Path) -> dict[str, list[int]]:
-    """В списке хранятся [min, max, сумма, количество] в десятых градуса."""
-    stations: dict[str, list[int]] = {}
+def collect_stats(path: Path) -> dict[str, StationStats]:
+    stations: dict[str, StationStats] = {}
     with path.open(encoding="utf-8") as file:
         for line in file:
             name, raw_temperature = line.rstrip("\n").split(";")
             value = round(float(raw_temperature) * 10)
-            if name not in stations:
-                stations[name] = [value, value, value, 1]
+            stat = stations.get(name)
+            if stat is None:
+                stations[name] = StationStats(value)
             else:
-                stat = stations[name]
-                stat[0] = min(stat[0], value)
-                stat[1] = max(stat[1], value)
-                stat[2] += value
-                stat[3] += 1
+                stat.update(value)
     return stations
 
 
@@ -42,9 +30,7 @@ def main() -> int:
         print(f"Ошибка чтения файла: {error}", file=sys.stderr)
         return 1
     for name in sorted(stations):
-        minimum, maximum, total, count = stations[name]
-        mean = rounded_mean_tenths(total, count)
-        print(f"{name};{format_tenths(minimum)};{format_tenths(mean)};{format_tenths(maximum)}")
+        print(f"{name};{stations[name]!r}")
     return 0
 
 
