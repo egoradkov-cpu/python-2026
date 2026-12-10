@@ -1,4 +1,4 @@
-"""Версия 2: текстовое чтение и класс StationStats."""
+"""Версия 3: меньше строковых операций и StationStats со __slots__."""
 
 import sys
 from pathlib import Path
@@ -6,12 +6,17 @@ from pathlib import Path
 from stats import StationStats
 
 
+def parse_tenths(raw: str) -> int:
+    # float понимает завершающий \n, поэтому отдельный rstrip не нужен.
+    return round(float(raw) * 10)
+
+
 def collect_stats(path: Path) -> dict[str, StationStats]:
     stations: dict[str, StationStats] = {}
     with path.open(encoding="utf-8") as file:
         for line in file:
-            name, raw_temperature = line.rstrip("\n").split(";")
-            value = round(float(raw_temperature) * 10)
+            name, _, raw_temperature = line.rpartition(";")
+            value = parse_tenths(raw_temperature)
             stat = stations.get(name)
             if stat is None:
                 stations[name] = StationStats(value)

@@ -1,17 +1,23 @@
-"""Первая объектно-ориентированная версия StationStats."""
+"""Статистика измерений одной метеостанции."""
 
 
 def format_tenths(value: int) -> str:
+    """Переводит целое число десятых градуса в строку без ошибок float."""
     sign = "-" if value < 0 else ""
     absolute = abs(value)
     return f"{sign}{absolute // 10}.{absolute % 10}"
 
 
 def rounded_mean_tenths(total: int, count: int) -> int:
+    """Округляет среднее до десятых по правилу «половина вверх»."""
     return (2 * total + count) // (2 * count)
 
 
 class StationStats:
+    """Минимум, максимум, сумма и число измерений в десятых градуса."""
+
+    __slots__ = ("_min", "_max", "_total", "_count")
+
     def __init__(self, value: int) -> None:
         self._min = value
         self._max = value
@@ -19,6 +25,7 @@ class StationStats:
         self._count = 1
 
     def update(self, value: int) -> None:
+        """Учитывает одно новое измерение."""
         if value < self._min:
             self._min = value
         if value > self._max:
@@ -27,6 +34,7 @@ class StationStats:
         self._count += 1
 
     def merge(self, other: "StationStats") -> None:
+        """Объединяет текущий объект со статистикой другого объекта."""
         if other._min < self._min:
             self._min = other._min
         if other._max > self._max:
