@@ -1,0 +1,33 @@
+version,file,line,func,ncalls,tottime,cumtime,share
+v1-dict,/mnt/agents/output/Python-2026-solutions/versions/v1-dict/main.py,17,collect_stats,1,9.412475982,14.320441207,0.6566895804472819
+v2-class,/mnt/agents/output/Python-2026-solutions/versions/v2-class/main.py,9,collect_stats,1,8.095390733,14.049470872,0.5753170973052575
+v3-slots,/mnt/agents/output/Python-2026-solutions/versions/v3-slots/main.py,14,collect_stats,1,5.839232308000001,12.931057949000001,0.4513076719276099
+v4-bytes,/mnt/agents/output/Python-2026-solutions/versions/v4-bytes/main.py,14,collect_stats,1,5.682551483,12.912120591,0.43944544896768445
+v4-bytes,/mnt/agents/output/Python-2026-solutions/versions/v4-bytes/main.py,9,parse_tenths,10000000,2.4652271270000004,3.400768696,0.1906419756816535
+v3-slots,/mnt/agents/output/Python-2026-solutions/versions/v3-slots/main.py,9,parse_tenths,10000000,2.397049086,3.32671996,0.18526521731576656
+v4-bytes,/mnt/agents/output/Python-2026-solutions/versions/v4-bytes/stats.py,27,update,9999589,1.467083775,1.467083775,0.11345313634320493
+v3-slots,/mnt/agents/output/Python-2026-solutions/versions/v3-slots/stats.py,27,update,9999589,1.404369849,1.404369849,0.10854215993585009
+v2-class,/mnt/agents/output/Python-2026-solutions/versions/v2-class/stats.py,21,update,9999589,1.4823733490000002,1.4823733490000002,0.10534818644304139
+v2-class,~,0,<method 'split' of 'str' objects>,10000001,1.3090628320000002,1.3090628320000002,0.09303148588324477
+v4-bytes,~,0,<method 'get' of 'dict' objects>,10000058,1.190832487,1.190832487,0.09208995615095587
+v1-dict,~,0,<method 'split' of 'str' objects>,10000001,1.312866812,1.312866812,0.09159608562127224
+v4-bytes,~,0,<method 'rpartition' of 'bytes' objects>,10000000,1.1707683500000001,1.1707683500000001,0.09053834791326697
+v3-slots,~,0,<method 'rpartition' of 'str' objects>,10000099,1.1626491220000001,1.1626491220000001,0.08985983787622578
+v3-slots,~,0,<method 'get' of 'dict' objects>,10000058,1.14399891,1.14399891,0.0884183840489573
+v2-class,~,0,<method 'get' of 'dict' objects>,10000058,1.202659245,1.202659245,0.08546967635054763
+v4-bytes,~,0,<built-in method builtins.round>,10000000,0.9355415690000001,0.9355415690000001,0.07234769206175215
+v3-slots,~,0,<built-in method builtins.round>,10000000,0.929670874,0.929670874,0.0718532121472579
+v1-dict,~,0,<method 'rstrip' of 'str' objects>,10000566,1.014953685,1.014953685,0.07081128396509864
+v2-class,~,0,<method 'rstrip' of 'str' objects>,10000580,0.959239809,0.959239809,0.06817052823453008
+v2-class,~,0,<built-in method builtins.round>,10000000,0.9453480750000001,0.9453480750000001,0.06718328100397485
+v1-dict,~,0,<built-in method builtins.round>,10000000,0.96177268,0.96177268,0.0671009518560977
+v1-dict,~,0,<built-in method builtins.min>,9999597,0.7894309530000001,0.7894309530000001,0.05507701504992461
+v1-dict,~,0,<built-in method builtins.max>,9999601,0.774909513,0.774917603,0.054063883291678765
+v3-slots,~,0,<built-in method _codecs.utf_8_decode>,16817,0.048900816,0.048900816,0.0037794888540544115
+v2-class,~,0,<built-in method _codecs.utf_8_decode>,16817,0.049212133000000005,0.049212133000000005,0.0034973705956337655
+v1-dict,~,0,<built-in method _codecs.utf_8_decode>,16817,0.048939325000000006,0.048939325000000006,0.003414398598528416
+v2-class,~,0,<built-in method _io.open_code>,7,0.010480823,0.010480823,0.0007448431909716668
+v4-bytes,~,0,<built-in method _io.open_code>,7,0.009159789,0.009159789,0.0007083486355726269
+v1-dict,/mnt/agents/output/Python-2026-solutions/versions/v1-dict/main.py,1,<module>,1,0.005777631,14.331618166,0.0004030937326825478
+v3-slots,<frozen codecs>,322,decode,16817,0.005099223,0.05400003900000001,0.00039411318806700275
+v4-bytes,~,0,<built-in method builtins.print>,411,0.0026589400000000003,0.0026589400000000003,0.00020562226062952768

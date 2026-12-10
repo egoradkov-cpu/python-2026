@@ -1,0 +1,5 @@
+storage,objects,bytes_per_object
+DictStore,100000,303.93384
+ClassStore,100000,143.94248
+SlotsStore,100000,103.92704
+DataclassStore,100000,143.94248
